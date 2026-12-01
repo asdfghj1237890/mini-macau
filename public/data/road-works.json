@@ -1,52 +1,12 @@
 {
-  "fetchedAtUtc": "2026-11-30T00:29:47.587177+00:00",
-  "exportedAt": "2026-11-30T00:30:18+0800",
+  "fetchedAtUtc": "2026-12-01T08:40:49.893591+00:00",
+  "exportedAt": "2026-12-01T00:30:17+0800",
   "source": {
     "name": "交通事務局 (DSAT) – 工程改道消息",
     "dataset": "https://data.gov.mo/Detail?id=81c17efc-3e92-484e-ab14-de7fa0f90f01",
     "download": "https://api.data.gov.mo/document/download/81c17efc-3e92-484e-ab14-de7fa0f90f01"
   },
   "notices": [
-    {
-      "id": "2258/2025",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "沙梨頭北街,俾若翰街",
-        "pt": "Rua Norte do Patane,Rua do Comandante João Belo"
-      },
-      "reason": {
-        "zh": "建造行人天橋工程",
-        "pt": "Obra de Construção da Passagens Superior para Peões"
-      },
-      "principal": {
-        "zh": "公共建設局",
-        "pt": "DSOP"
-      },
-      "contractor": {
-        "zh": "振華海灣工程有限公司-建鵬建築工程有限公司合作經營",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因繼續進行建造行人天橋工程，以下路段將在警方協助下實施以下臨時交通措施：\n有限度通車\n於本年9月1日至2026年11月30日\n俾若翰街近宏開大廈路段；\n於本年9月1日至2026年2月15日\n介乎青洲街與俾若翰街之間的一段沙梨頭北街；\n禁止泊車\n於本年9月1日至2026年11月30日\n禁止車輛停泊於沙梨頭北街近宏開大廈之電單車泊車區（佔用15米）；\n禁止車輛停泊於俾若翰街近快達樓的扶康會泊車位；\n禁止車輛停泊於俾若翰街近快達樓的上落客貨位，並用作設置扶康會留用泊車位。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido a obra de construção da Passagens Superior para Peões, serão introduzidas alterações provisórias ao trânsito nas seguintes vias e com apoio policial:\nFicará com condicionamentos ao trânsito\nNos dias 01/09/2025 ao dia 30/11/2026\no troço da Rua do Comandante João Belo junto do Edf. Weng Hoi;\nNos dias 01/09/2025 ao dia 15/02/2026\no troço da Rua Norte do Patane entre a Rua do Conselheiro Borja e a Rua do Comandante João Belo;\nSerá proibido o estacionamento\nNos dias 01/09/2025 ao dia 30/11/2026\nSerà proibido o estacionamento nos lugares-parque de motociclos na Rua do Comandante João Belo junto do Edf. Weng Hoi (ocupado 15 metros);\nSerá proibido o estacionamento no lugar-parque reservado à Fu Hong de Macau na Rua do Comandante João Belo junto do Edf. Fai Tat;\nSerá proibido o estacionamento na zona de carga-descarga e tomada-largada de passageiros na Rua do Comandante João Belo junto do Edf. Fai Tat, para colocado provisória de lugares de estacionamento reservados à Associação de Reabilitação Fu Hong de Macau.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 455,
-        "hours": 10
-      },
-      "startDate": "2025-09-01",
-      "endDate": "2026-11-30",
-      "onlineDate": "2025-08-30",
-      "coordinates": [
-        113.542166,
-        22.208282
-      ],
-      "previousNotice": null
-    },
     {
       "id": "3363/2025",
       "restriction": "limited",
@@ -206,46 +166,6 @@
         22.210749
       ],
       "previousNotice": "1859/2025"
-    },
-    {
-      "id": "1234/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "關閘廣場",
-        "pt": "Praça das Portas do Cerco"
-      },
-      "reason": {
-        "zh": "遷移管道工程",
-        "pt": "Obra de Recolocação de Tubos de PVC"
-      },
-      "principal": {
-        "zh": "公共建設局",
-        "pt": "DSOP"
-      },
-      "contractor": {
-        "zh": "中國土木工程(澳門)有限公司/南光置業有限公司/中鐵十六局集團有限公司澳門代表處合作經營",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因進行遷移管道工作，於本年5月11日至11月30日，關閘廣場近關閘邊檢大樓的路段將實施有限度通車。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido a obra de recolocação de Tubos de PVC, o troço da Praça das Portas do Cerco junto do Posto Fronteiriço das Portas do Cerco ficará com condicionamentos ao trânsito, do dia 11/05/2026 ao dia 30/11/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 208,
-        "hours": 14
-      },
-      "startDate": "2026-05-06",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-05-04",
-      "coordinates": [
-        113.55023,
-        22.216198
-      ],
-      "previousNotice": null
     },
     {
       "id": "1355/2026",
@@ -1328,46 +1248,6 @@
       "previousNotice": "1572/2026"
     },
     {
-      "id": "2797/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "聖德倫街",
-        "pt": "Rua Cidade de Santarém"
-      },
-      "reason": {
-        "zh": "搬運及起卸紙牌工作",
-        "pt": "Trabalhos de Transporte e Carregamento de Cartas"
-      },
-      "principal": {
-        "zh": "銀河娛樂場股份有限公司",
-        "pt": "GALAXY CASINO S.A."
-      },
-      "contractor": {
-        "zh": "",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因進行搬運及起卸紙牌工作，於2026年10月3日、5日、8日、10日、12日、15日、17日、19日、22日、24日、26日、29日、31日、11月2日、5日、7日、9日、12日、14日、16日、19日、21日、23日、26日、28日及30日，每日上午9時至中午12時，聖德倫街近星際酒店的路段將在警方協助下實施有限度通車，另准許相關運輸車輛，在設置適當交通標誌的條件下，在該處停泊及上、落貨。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de transporte e carregamento de cartas, o troço da Rua Cidade de Santarém junto do Star World Hotel ficará com condicionamentos ao trânsito e com apoio policial, sendo permitido o estacionamento do veículo de transporte no local durante as operações de cargas e descargas, que deverá estar devidamente sinalizado, das 09H00 às 12H00, nos dias 03, 05, 08, 10, 12, 15, 17, 19, 22, 24, 26, 29, 31/10/2026, 02, 05, 07, 09, 12, 14, 16, 19, 21, 23, 26, 28 e 30/11/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 58,
-        "hours": 3
-      },
-      "startDate": "2026-10-03",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-10-01",
-      "coordinates": [
-        113.548372,
-        22.189351
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "2899/2026",
       "restriction": "limited",
       "restrictionText": {
@@ -2288,46 +2168,6 @@
       "previousNotice": null
     },
     {
-      "id": "3332/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "海洋花園第二街",
-        "pt": "Rua Dois dos Jardins do Oceano"
-      },
-      "reason": {
-        "zh": "管道鋪設工程",
-        "pt": "Obra de Lançamento de Tubos de PVC"
-      },
-      "principal": {
-        "zh": "澳門電訊股份有限公司",
-        "pt": "CTM"
-      },
-      "contractor": {
-        "zh": "鴻運工程有限公司",
-        "pt": "E & E Empresa de Instalaçòes e Engenharia Lda."
-      },
-      "details": {
-        "zh": "因進行管道鋪設工程，於本年11月11日至30日，海洋花園第二街近培華中學的路段將實施有限度通車，並禁止車輛停泊在該路段的電單車泊車位。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido à obra de lançamento de tubos de PVC, o troço da Rua Dois dos Jardins do Oceano junto do Escola Secundária Pui Va ficará com condicionamentos ao trânsito, sendo proibido o estacionamento nos lugares-parque de motociclos, do dia 11/11/2026 ao dia 30/11/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 19,
-        "hours": 23
-      },
-      "startDate": "2026-11-11",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-09",
-      "coordinates": [
-        113.543316,
-        22.162595
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "3373/2026",
       "restriction": "no_parking",
       "restrictionText": {
@@ -2448,46 +2288,6 @@
       "previousNotice": null
     },
     {
-      "id": "3286/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "友誼橋大馬路、友誼大馬路",
-        "pt": "Avenida da Ponte da Amizade Avenida da Amizade"
-      },
-      "reason": {
-        "zh": "遛狗區優化工程及設置臨時出入口通道",
-        "pt": "Obras de Optimização da Zona de Passeio Canino e Abertura de um Acesso Provisório"
-      },
-      "principal": {
-        "zh": "市政署",
-        "pt": "IAM"
-      },
-      "contractor": {
-        "zh": "佳盛建築工程有限公司",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因繼續進行遛狗區優化工程及設置臨時出入口通道，於本年11月15日至18日及23日至30日每日上午9時30分至下午5時30分，以下道路將實施有限度通車：\n遛狗區優化工程\n友誼橋大馬路及友誼大馬路近遛狗區的路段。\n設置臨時出入口通道\n星期日及公眾假期除外，友誼大馬路近燈柱編號208D03的路段及禁止泊車。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido às obras de optimização da zona de passeio canino e abertura de um acesso provisório, as seguintes vias ficarão com condicionamentos ao trânsito, das 09H30 às 17H30, nos dias 15 a 18, 23 a 30/11/2026:\nObras de Optimização da Zona de Passeio Canino\nos troços da Avenida da Ponte da Amizade e da Avenida da Amizade junto da zona de passeio canino.\nAbertura de um Acesso Provisório\nà excepção dos Domingos e feriados, o troço da Avenida da Amizade junto da iluminação pública n.º 208D03, sendo proibido o estacionamento no local em causa.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 15,
-        "hours": 23
-      },
-      "startDate": "2026-11-15",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-13",
-      "coordinates": [
-        113.560784,
-        22.204435
-      ],
-      "previousNotice": "2024/2026"
-    },
-    {
       "id": "3381/2026",
       "restriction": "limited",
       "restrictionText": {
@@ -2528,46 +2328,6 @@
       "previousNotice": null
     },
     {
-      "id": "3363/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "罅些喇海軍上將巷",
-        "pt": "Travessa do Almirante Lacerda"
-      },
-      "reason": {
-        "zh": "天然氣管道鋪設工程",
-        "pt": "Obra de Instalação de Tubagens de Gas Natural"
-      },
-      "principal": {
-        "zh": "澳門城市燃氣有限公司",
-        "pt": "Macau City Gas Company Limited"
-      },
-      "contractor": {
-        "zh": "利豐建築工程有限公司",
-        "pt": "Companhia de Construção e Engenharia Lei Fung, Lda."
-      },
-      "details": {
-        "zh": "因進行天然氣管道鋪設工程，於2026年11月16日至30日，罅些喇海軍上將巷近沙梨頭海邊大馬路 (靠近祐適工業大廈一側)將實施有限度通車，並禁止車輛停泊在該路段的上落客貨區。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido às obras de instalação de tubagens de gas natural, o troço da Travessa do Almirante Lacerda junto da Avenida Marginal do Patane (do lado do Edifício Industrial Yau Sek) ficará com condicionamentos ao trânsito, sendo proibido o estacionamento na zona de carga-descarga e tomada-largada de passageiros deste troço, nos dias 16 a 30/11/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 15,
-        "hours": 0
-      },
-      "startDate": "2026-11-16",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-14",
-      "coordinates": [
-        113.542173,
-        22.20439
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "3410/2026",
       "restriction": "limited",
       "restrictionText": {
@@ -2604,46 +2364,6 @@
       "coordinates": [
         113.536037,
         22.209901
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3418/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "澳門橋大馬路、馬萬祺博士大馬路、鏡海大馬路",
-        "pt": "Avenida da Ponte Macau Avenida Doutor Ma Man Kei Avenida do Mar de Espelho"
-      },
-      "reason": {
-        "zh": "植樹工作",
-        "pt": "Plantação de Árvores"
-      },
-      "principal": {
-        "zh": "弗蘭特環保有限公司",
-        "pt": "FRIEND ENVIRONMENTAL PROTECTION LIMITED"
-      },
-      "contractor": {
-        "zh": "",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因進行植樹工作，每日上午10時至中午12時及下午2時至4時，以下道路將在警方協助下實施有限度通車，另准許編號MY-57-03的工作車輛，在設置適當交通標誌的條件下，於工作時在該處停泊：\n於2026年11月17日至24日\n介乎馬萬祺博士大馬路與東城第六街之間的一段澳門橋大馬路。\n於2026年11月24日至30日\n介乎澳門橋大馬路與東城中大馬路之間的一段馬萬祺博士大馬路。\n介乎泰安大馬路與東城中大馬路之間的一段鏡海大馬路。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de plantação de árvores, as seguintes vias ficarão com condicionamentos ao trânsito e com apoio policial, das 10H00 às 12H00 e das 14H00 às 16H00:\ndos dias 17 a 24/11/2026\no troço da Avenida da Ponte Macau entre a Avenida Doutor Ma Man Kei e a Rua Seis da Zona Este.\ndos dias 24 a 30/11/2026\no troço da Avenida Doutor Ma Man Kei entre a Avenida da Ponte Macau e a Avenida Central da Zona Este.\no troço da Avenida do Mar de Espelho entre a Avenida de Tai On e a Avenida Central da Zona Este.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 13,
-        "hours": 6
-      },
-      "startDate": "2026-11-17",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-15",
-      "coordinates": [
-        113.55223,
-        22.186911
       ],
       "previousNotice": null
     },
@@ -2888,46 +2608,6 @@
       "previousNotice": null
     },
     {
-      "id": "3435/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "士多鳥拜斯大馬路、友誼大馬路、宋玉生廣場",
-        "pt": "Avenida de Sidónio Pais Avenida da Amizade Alameda Dr. Carlos D'Assumpção"
-      },
-      "reason": {
-        "zh": "拆除LED顯示屏工作",
-        "pt": "Trabalho de Demolição de Monitor LED"
-      },
-      "principal": {
-        "zh": "交通事務局",
-        "pt": "DSAT"
-      },
-      "contractor": {
-        "zh": "富邦工程有限公司",
-        "pt": "Fu Bon Engenharia Limitada"
-      },
-      "details": {
-        "zh": "因進行拆除LED顯示屏工作，本年11月23日至30日每日上午9時30分至下午4時30分，以下道路將實施有限度通車：\n士多鳥拜斯大馬路近燈柱編號220H04的路段。\n友誼大馬路近燈柱編號051A05的路段。\n宋玉生廣場近燈柱編號264B03的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido ao trabalho de demolição de Monitor LED, as seguintes vias ficarão com condicionamentos ao trânsito, das 09H30 às 16H30, nos dias 23 a 30/11/2026:\no troço da Avenida de Sidónio Pais junto da iluminação pública n.o 220H04.\no troço da Avenida da Amizade junto da iluminação pública n.o 051A05.\no troço da Alameda Dr. Carlos D'Assumpção junto da iluminação pública n.o 264B03.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 8,
-        "hours": 0
-      },
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-21",
-      "coordinates": [
-        113.550156,
-        22.18926
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "3439/2026",
       "restriction": "limited",
       "restrictionText": {
@@ -3164,46 +2844,6 @@
       "coordinates": [
         113.539196,
         22.165315
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3459/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "多處道路",
-        "pt": "Vários Arruamentos"
-      },
-      "reason": {
-        "zh": "翻新巴士站及的士站標線工作",
-        "pt": "Trabalhos de Pintura de Sinalização Horizontal nas Paragens de Autocarros e na Praça de Táxi"
-      },
-      "principal": {
-        "zh": "交通事務局",
-        "pt": "DSAT"
-      },
-      "contractor": {
-        "zh": "利馬建築工程有限公司",
-        "pt": "Companhia de Construção Imobiliaria Resoma Limitada"
-      },
-      "details": {
-        "zh": "因進行翻新巴士站及的士站標線工作，於本年11月23日至29日，每日上午9時30分至下午4時30分及晚上10時至翌日上午6時，以下路段將實施有限度通車：\n蘇利安圓形地巴士站 (M330/2)；\n孫逸仙大馬路/金沙巴士站 (M259)；\n提督/高士德巴士站 (M109)；\n二龍喉公園巴士站 (M61)；\n連勝/鏡湖醫院巴士站 (M121)；\n約翰四世大馬路巴士站 (M173)；\n司打口總站 (M138)；\n城市日前地近壹號湖畔的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de pintura de sinalização horizontal nas paragens de autocarros, as seguintes vias ficarão com condicionamentos ao trânsito, das 09H30 às 16H30 e das 22H00 às 06H00, nos dias 23 a 29/11/2026:\na paragem de autocarros (Rotunda Leonel Sousa) (M330/2);\na paragem de autocarros (Av. Dr. Sun Yat-Sen / Sands) (M259);\na paragem de autocarros (Almirante Lacerda / Horta e Costa) (M109);\na paragem de autocarros (Jardim Flora) (M61);\na paragem de autocarros (C. Amaral / Hospital Kiang Wu) (M121);\na paragem de autocarros (Av. D. João IV) (M173);\na paragem de autocarros (Praça Ponte Horta / Terminal) (M138);\no troço da Praceta 24 de Junho junto do One Central.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 6,
-        "hours": 21
-      },
-      "startDate": "2026-11-23",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-21",
-      "coordinates": [
-        113.548843,
-        22.163974
       ],
       "previousNotice": null
     },
@@ -3568,86 +3208,6 @@
       "previousNotice": null
     },
     {
-      "id": "3366/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "塔石廣場地下行車道",
-        "pt": "Passagem Inferior para viaturas da Praça do Tap Seac"
-      },
-      "reason": {
-        "zh": "維修照明系統工作",
-        "pt": "Trabalhos de Reparação dos Circuitos de Iluminação Pública"
-      },
-      "principal": {
-        "zh": "澳門電力股份有限公司",
-        "pt": "CEM"
-      },
-      "contractor": {
-        "zh": "鴻運工程有限公司",
-        "pt": "E & E Empresa de Instalaçòes e Engenharia Lda."
-      },
-      "details": {
-        "zh": "因進行維修照明系統工作，於本年11月26日、27日、30日凌晨1時30分至5時30分，塔石廣場地下行車道將在警方協助下實施有限度通車，並准許編號AC-11-79、AB-39-60或AA-40-32之其中一部工作車輛，在設置適當交通標誌的條件下，在該處停泊及上、落貨。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de reparação dos circuitos de iluminação pública, a passagem inferior para viaturas da Praça do Tap Seac ficará com condicionamentos ao trânsito e com apoio policial, sendo permitido o estacionamento momentâneo do veículo com a matrícula n.o AC-11-79, AB-39-60 ou AA-40-32 no local, apenas um de cada vez, durante as operações de cargas e descargas, que deverá estar devidamente sinalizadas, das 01H30 às 05H30, nos dias 26, 27, 30/11/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 3,
-        "hours": 0
-      },
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-24",
-      "coordinates": [
-        113.547019,
-        22.197579
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3467/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "美副將大馬路",
-        "pt": "Avenida do Coronel Mesquita"
-      },
-      "reason": {
-        "zh": "維修路面工程",
-        "pt": "Obra de Reparação de Pavimento"
-      },
-      "principal": {
-        "zh": "公共建設局",
-        "pt": "DSOP"
-      },
-      "contractor": {
-        "zh": "長江建築有限公司",
-        "pt": "Cheong Kong Construction Co. Ltd."
-      },
-      "details": {
-        "zh": "因進行維修路面工程，美副將大馬路將在警方協助下實施有限度通車︰\n於本年11月26日上午10時至下午5時\n近望廈炮台巴士站的路段。\n臨時停用望廈炮台巴士站(M105)。\n於本年11月27日上午10時至30日下午6時\n近愉景花園巴士站的路段。\n臨時停用愉景花園巴士站(M272)。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido a obra de reparação de pavimento, a Avenida do Coronel Mesquita ficará com condicionamentos ao trânsito e com apoio policial:\nDas 10H00 às 17H00 do dia 26/11/2026\no troço junto da paragem de autocarro FORTE MONG-HÁ.\na paragem de autocarro Forte de Mong Há (M105) ficará temporariamente desactivada.\nDas 10H00 do dia 27/11/2026 às 18H00 do dia 30/11/2026\no troço junto da paragem de autocarro SUNNY VIEW GARDEN.\na paragem de autocarro Sunny View Garden (M272) ficará temporariamente desactivada.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 4,
-        "hours": 8
-      },
-      "startDate": "2026-11-26",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-24",
-      "coordinates": [
-        113.548371,
-        22.20538
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "3512/2026",
       "restriction": "limited",
       "restrictionText": {
@@ -3764,166 +3324,6 @@
       "coordinates": [
         113.542234,
         22.208192
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3481/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "提督馬路",
-        "pt": "Avenida do Almirante Lacerda"
-      },
-      "reason": {
-        "zh": "下水道整治工程",
-        "pt": "Obra de Reordenamento de Esgoto"
-      },
-      "principal": {
-        "zh": "公共建設局",
-        "pt": "DSOP"
-      },
-      "contractor": {
-        "zh": "成龍工程有限公司",
-        "pt": ""
-      },
-      "details": {
-        "zh": "為繼續進行下水道整治工程，於2026年11月28日至11月30日，相關道路維持引入以下臨時交通改動措施：\n介乎燈柱編號77E10與77E14之間一段提督馬路\n往美副將大馬路方向實施有限度通車；\n往青洲大馬路方向實施雙向行車。\n巴波沙行車天橋(往美副將大馬路方向)禁止車身長度超過5米以上的車輛通行；\n封閉提督馬路近思親園及天主教殯儀館之掉頭車行處。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido à obra de reordenamento de esgoto, serão introduzidas alterações temporárias ao trânsito nas seguintes vias e com apoio policial, nos dias 28/11/2026 a 30/11/2026:\no troço da Avenida do Almirante Lacerda entre as iluminações públicas n.os 77E10 e 77E14\npara a Avenida do Coronel Mesquita ficará com condicionamentos ao trânsito;\npara a Avenida do Conselheiro Borja processar-se-á em dois sentidos.\nserá proibida de circulação veículos com o comprimento superior a 5 metros no viaduto da Avenida de Artur Tamagnini Barbosa (para a Avenida do Coronel Mesquita)；\nficará vedado ao trânsito a faixa central para inversão de marcha no Edf. Si Chan Yuen e a Casa Funerária Diocesana.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 2,
-        "hours": 9
-      },
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-26",
-      "coordinates": [
-        113.545763,
-        22.207332
-      ],
-      "previousNotice": "3336/2026"
-    },
-    {
-      "id": "3514/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "東亞運大馬路,石排灣馬路",
-        "pt": "Avenida dos Jogos da Ásia Oriental,Estrada de Seac Pai Van"
-      },
-      "reason": {
-        "zh": "維修超速偵測系統工作",
-        "pt": "Trabalhos de Reparação de Monitorização do Sistema de Detecção de Excesso de Velocidade"
-      },
-      "principal": {
-        "zh": "南洋資訊有限公司",
-        "pt": "Nam Yeong Tecnologias de Informação Limitada"
-      },
-      "contractor": {
-        "zh": "",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因進行維修超速偵測系統工作，於本年11月28日至30日，每日上午9時30分至下午5時，相關道路將在警方協助下實施有限度通車，另准許編號ML-58-06或MT-23-44之其中一部工作車輛，在設置適當交通標誌的條件下，於工作時在該處短暫停泊、上落貨︰\n氹仔東亞運大馬路近燈柱編號766A38的路段\n路環石排灣馬路近燈柱編號931A03的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de reparação de monitorização do sistema de detecção de excesso de velocidade, as seguintes vias ficarão com condicionamentos ao trânsito e com apoio policial, sendo permitido o estacionamento momentâneo do veículo com a matrícula n.o ML-58-06 ou MT-23-44 no local, apenas um de cada vez, durante a execução dos trabalhos, que deverá estar devidamente sinalizadas, das 09H30 às 17H00, nos dias 28 a 30/11/2026:\no troço da Avenida dos Jogos da Ásia Oriental na Ilha da Taipa junto da iluminação pública n.o 766A38;\no troço da Estrada de Seac Pai Van em Coloane junto da iluminação pública n.o 931A03.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 2,
-        "hours": 8
-      },
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-26",
-      "coordinates": [
-        113.544513,
-        22.153356
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3515/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "士多鳥拜斯大馬路,馬萬祺博士大馬路",
-        "pt": "Avenida de Sidónio Pais,Avenida Doutor Ma Man Kei"
-      },
-      "reason": {
-        "zh": "檢測標線及標誌工作",
-        "pt": "Trabalhos de Verificação de Sinalização Horizontal e Vertical"
-      },
-      "principal": {
-        "zh": "公共建設局",
-        "pt": "DSOP"
-      },
-      "contractor": {
-        "zh": "利成建築工程有限公司",
-        "pt": "LEI SENG CONSTRUCTION CO.LTD"
-      },
-      "details": {
-        "zh": "因進行檢測標線及標誌工作，於本年11月28日至30日，每日上午9時30分至中午12時30分，相關道路將在警方協助下實施有限度通車︰\n士多鳥拜斯大馬路近龍鳳閣的路段；\n馬萬祺博士大馬路近馬萬祺博士大馬路行車天橋的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de verificação de sinalização horizontal e vertical, as seguintes vias ficarão com condicionamentos ao trânsito e com apoio policial, das 09H30 às 12H30, nos dias 28 a 30/11/2026:\no troço da Avenida de Sidónio Pais junto da Edf. Lung Fung Kok;\no troço da Avenida Doutor Ma Man Kei junto da viaduto da Avenida Doutor Ma Man Kei.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 2,
-        "hours": 3
-      },
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-26",
-      "coordinates": [
-        113.562863,
-        22.210457
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3536/2026",
-      "restriction": "no_parking",
-      "restrictionText": {
-        "zh": "禁止泊車",
-        "pt": "Ficará proibido ao estacionamento"
-      },
-      "location": {
-        "zh": "火船頭街",
-        "pt": "Rua das Lorchas"
-      },
-      "reason": {
-        "zh": "設置標線及標誌工作",
-        "pt": "Trabalhos de Instalação de Sinalização Horizontal e Vertical"
-      },
-      "principal": {
-        "zh": "交通事務局",
-        "pt": "DSAT"
-      },
-      "contractor": {
-        "zh": "新宏達建材裝飾工程有限公司",
-        "pt": "Xin Hong Da Building & Decoration Co Ltd"
-      },
-      "details": {
-        "zh": "因進行設置標線及標誌工作，於本年11月28日至30日，禁止車輛停泊在火船頭街近海濱大廈的路段之上落客貨位。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de instalação de sinalização horizontal e vertical, será proibido o estacionamento na zona de carga-descarga e tomada-largada de passageiros no troço da Rua das Lorchas junto do Edf. Hoi Pan, nos dias 28 a 30/11/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 2,
-        "hours": 9
-      },
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-30",
-      "onlineDate": "2026-11-26",
-      "coordinates": [
-        113.535768,
-        22.194423
       ],
       "previousNotice": null
     },
@@ -4968,6 +4368,86 @@
       "previousNotice": null
     },
     {
+      "id": "3603/2026",
+      "restriction": "limited",
+      "restrictionText": {
+        "zh": "有限度通車",
+        "pt": "Ficará com condicionamentos ao trânsito"
+      },
+      "location": {
+        "zh": "多處道路",
+        "pt": "Vários Arruamentos"
+      },
+      "reason": {
+        "zh": "交通監測系統維修及保養工作",
+        "pt": "Trabalhos de Manutenção e Reparação do Sistema de Monitorização de Tráfego"
+      },
+      "principal": {
+        "zh": "交通事務局",
+        "pt": "DSAT"
+      },
+      "contractor": {
+        "zh": "澳門發展及質量研究所",
+        "pt": "IDQ"
+      },
+      "details": {
+        "zh": "因進行交通監測系統維修及保養工作，於本年12月1日至11日，每日凌晨零時至4時，以下道路將在警方協助下實施有限度通車，並准許車牌號碼MS-32-15或MU-65-95之其中一部工作車輛停泊：\n看台街近康和廣場的路段；\n慕拉士大馬路近榮陞花園大廈的路段；\n水坑尾街近婦聯大廈、近公共行政大樓及近天神巷的路段；\n連勝馬路近康勝大廈的路段；\n士多鳥拜斯大馬路近翠華大廈的路段；\n東望洋街近塔石體育館的路段；\n關閘廣場近澳門工會聯合總會工人體育場的路段；\n馬場大馬路近栢麗停車場的路段；\n鏡湖馬路近消防局的路段；\n飛喇士街近多寶花園的路段；\n南灣大馬路近中華廣場、近時代商業中心及近培道學校的路段；\n羅理基博士大馬路近治安警察局及近培道中學的路段；\n北京街近澳門中華總商會大廈的路段；\n宋玉生廣場近中土大廈及近建興隆廣場的路段；\n氹仔孫逸仙博士大馬路近大連街的路段；\n河邊新街近鹹魚街的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de manutenção e reparação de sistema de monitorização de tráfego, as seguintes vias ficarão com condicionamentos ao trânsito e com apoio policial, sendo permitido o estacionamento da respectivas viaturas n.os MS-32-15 ou MU-65-95 no local, apenas um de cada vez, durante a realização dos trabalhos, das 00H00 às 04H00, nos dias 01 a 11/12/2026:\no troço da Rua da Tribuna junto do Edifício Concórdia Square;\no troço da Avenida de Venceslau de Morais junto do Edifício Jardim Venceslau;\nos troços da Rua do Campo junto do Edifício Associação das Senhoras, do Edifício Administração Pública e da Travessa dos Anjos;\no troço da Estrada de Coelho do Amaral junto do Edifício Hong Seng;\no troço da Avenida de Sidónio Pais junto do Edifício Choi Wa;\no troço da Rua de Ferreira do Amaral junto do Pavilhão Polidesportivo Tap Seac;\no troço da Praça das Portas do Cerco junto do Ampo dos Operários da Associação Geral dos Operários de Macau;\no troço da Avenida do Hipódromo junto do Auto-Silo Pak Lai;\no troço da Estrada do Repouso junto do Corpo de Bombeiros;\no troço da Rua do General Ivens Ferraz junto do Edf. To Pou;\nos troços da Avenida da Praia Grande junto do China Plaza, do Edf. Comercial Si Toi e da Escola Pui Tou;\nos troços da Avenida do Dr. Rodrigo Rodrigues junto da Polícia de Segurança Pública e do Escola Pui Tou;\no troço da Rua de Pequim junto do Edifício da Associação Comercial de Macau;\nos troços da Alameda Dr. Carlos D'Assumpção junto da Estrada de China Civil Plaza e Praca Kin Heng Long;\no troço da Avenida Dr. Sun Yat Sen na Ilha da Taipa junto da Rua de Tai Lin;\no troço da Rua do Almirante Sérgio junto da Rua do Peixe Salgado.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 10,
+        "hours": 4
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-11",
+      "onlineDate": "2026-11-29",
+      "coordinates": [
+        113.558699,
+        22.158361
+      ],
+      "previousNotice": "2192/2025"
+    },
+    {
+      "id": "3612/2026",
+      "restriction": "limited",
+      "restrictionText": {
+        "zh": "有限度通車",
+        "pt": "Ficará com condicionamentos ao trânsito"
+      },
+      "location": {
+        "zh": "多處道路",
+        "pt": "Vários Arruamentos"
+      },
+      "reason": {
+        "zh": "電纜穿線工作",
+        "pt": "Trabalhos de Lançamento de Cabos"
+      },
+      "principal": {
+        "zh": "澳門電力股份有限公司",
+        "pt": "CEM"
+      },
+      "contractor": {
+        "zh": "長江建築有限公司",
+        "pt": "Cheong Kong Construction Co. Ltd."
+      },
+      "details": {
+        "zh": "因進行電纜穿線工作，相關道路將實施以下臨時交通管制措施：\n有限度通車(在警方協助下)\n本年12月1日至10日每日上午9時30分至下午4時30分\n介乎青草街與沙梨頭街之間的一段田畔街。\n介乎田畔新村與大井巷之間的一段大興街。\n大井巷。\n涼水街近信發大廈的路段。\n禁止車輛停泊\n本年12月1日至10日\n田畔街編號3259(11至13)的咪錶泊車位、上落客貨位及電單車泊車位。\n大興街編號3269(1至3)、3271(12至15)的咪錶泊車位、上落客貨位及電單車泊車位。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de lançamento de cabos, serão introduzidas alterações provisórias ao trânsito nas seguintes vias:\nFicarão com condicionamentos ao trânsito e com apoio policial\nDas 09H30 às 16H30 dos dias 01 a 10/12/2026\no troço da Rua de Entre-Campos entre a Rua da Erva e a Rua do Patane.\no troço da Rua de João de Araújo entre a Vila Nova de Entre Campos e a Travessa dos Poços.\na Travessa dos Poços.\no troço da Rua dos Curtidores junto do Edifício Son Fat.\nFicarão proibidos de estacionar\nNos dias 01 a 10/12/2026\nnos lugares-parque com parquímetros n.os 3259(11 a 13), na zona de carga-descarga e tomada-largada de passageiros e nos lugares-parque de motociclos na Rua de Entre-Campos.\nnos lugares-parque com parquímetros n.os 3269(01 a 03), 3271(12 a 15), na zona de carga-descarga e tomada-largada de passageiros e nos lugares-parque de motociclos na Rua de João de Araújo.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 10,
+        "hours": 0
+      },
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-10",
+      "onlineDate": "2026-11-29",
+      "coordinates": [
+        113.542065,
+        22.200886
+      ],
+      "previousNotice": null
+    },
+    {
       "id": "3574/2026",
       "restriction": "limited",
       "restrictionText": {
@@ -5044,6 +4524,206 @@
       "coordinates": [
         113.543407,
         22.1891
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3604/2026",
+      "restriction": "no_parking",
+      "restrictionText": {
+        "zh": "禁止泊車",
+        "pt": "Ficará proibido ao estacionamento"
+      },
+      "location": {
+        "zh": "關前後街,果欄街",
+        "pt": "Rua de Nossa Senhora do Amparo,Rua da Tercena"
+      },
+      "reason": {
+        "zh": "翻新標線及標誌工作",
+        "pt": "Trabalhos de Pintura de Sinalização Horizontal e Vertical"
+      },
+      "principal": {
+        "zh": "交通事務局",
+        "pt": "DSAT"
+      },
+      "contractor": {
+        "zh": "新宏達建材裝飾工程有限公司",
+        "pt": "Xin Hong Da Building & Decoration Co Ltd"
+      },
+      "details": {
+        "zh": "因進行翻新標線及標誌工作，於本年12月2日至5日，禁止車輛停泊在相關道路之電單車泊車位︰\n關前後街近短巷的路段；\n果欄街近西瓜里的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de pintura de sinalização horizontal e vertical, será proibido o estacionamento nos lugares-parque de motociclos nas seguintes vias, nos dias 02 a 05/12/2026:\no troço da Rua de Nossa Senhora do Amparo junto da Travessa Curta;\no troço da Rua da Tercena junto do Beco da Melancia.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 3,
+        "hours": 9
+      },
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-05",
+      "onlineDate": "2026-11-30",
+      "coordinates": [
+        113.539619,
+        22.196968
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3610/2026",
+      "restriction": "limited",
+      "restrictionText": {
+        "zh": "有限度通車",
+        "pt": "Ficará com condicionamentos ao trânsito"
+      },
+      "location": {
+        "zh": "友誼大馬路",
+        "pt": "Avenida da Amizade"
+      },
+      "reason": {
+        "zh": "維修超速偵測系統工作",
+        "pt": "Trabalhos de Reparação de Monitorização do Sistema de Detecção de Excesso de Velocidade"
+      },
+      "principal": {
+        "zh": "南洋資訊有限公司",
+        "pt": "Nam Yeong Tecnologias de Informação Limitada"
+      },
+      "contractor": {
+        "zh": "",
+        "pt": ""
+      },
+      "details": {
+        "zh": "因進行維修超速偵測系統工作，於本年12月2日上午9時30分至下午4時30分，友誼大馬路近燈柱編號181C04的路段將在警方協助下實施有限度通車，另准許編號AD-84-09或ML-58-06之其中一部工作車輛，在設置適當交通標誌的條件下，於該處停泊及進行工作。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de reparação de monitorização do sistema de detecção de excesso de velocidade, o troço da Avenida da Amizade junto da iluminação pública n.o 181C04 ficará com condicionamentos ao trânsito e com apoio policial, sendo permitido o estacionamento do veículo com a matrícula n.o AD-84-09 ou ML-58-06 no local, apenas um de cada vez, durante a execução dos trabalhos, que deverá estar devidamente sinalizado, das 09H30 às 16H30 do dia 02/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 0,
+        "hours": 7
+      },
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "onlineDate": "2026-11-30",
+      "coordinates": [
+        113.561829,
+        22.200867
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3614/2026",
+      "restriction": "limited",
+      "restrictionText": {
+        "zh": "有限度通車",
+        "pt": "Ficará com condicionamentos ao trânsito"
+      },
+      "location": {
+        "zh": "青洲河邊馬路、鴨涌馬路、何賢紳士大馬路",
+        "pt": "Estrada Marginal da Ilha Verde Estrada do Canal dos Patos Avenida do Comendador Ho Yin"
+      },
+      "reason": {
+        "zh": "檢測工作",
+        "pt": "Verificação"
+      },
+      "principal": {
+        "zh": "澳門電力股份有限公司",
+        "pt": "CEM"
+      },
+      "contractor": {
+        "zh": "長江建築有限公司",
+        "pt": "Cheong Kong Construction Co. Ltd."
+      },
+      "details": {
+        "zh": "因進行光纖穿線工作，以下道路將實施有限度通車，並准許相關工作車輛，在設置適當交通標誌條件下於工作地點附近短暫停泊：\n本年12月2日至3日每日晚上9時至翌日凌晨5時\n介乎青洲河邊馬路休憩區與鴨涌馬路之間的一段青洲河邊馬路。\n本年12月3日至4日每日凌晨1時至5時\n何賢紳士大馬路及鴨涌馬路近青茂口岸澳門邊境大樓的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de lançamento de cabos de fibra óptica, as seguintes vias ficarão com condicionamentos ao trânsito, sendo permitida a paragem momentânea do veículo no local, durante a execução dos trabalhos, que deverá estar devidamente sinalizado:\nDas 21H00 às 05H00 dos dias 02 a 03/12/2026\no troço da Estrada Marginal da Ilha Verde entre a zona de lazer da estrada marginal da ilha verde e a Estrada do Canal dos Patos.\nDas 01H00 às 05H00 dos dias 03 a 04/12/2026\nos troços da Avenida do Comendador Ho Yin e da Estrada do Canal dos Patos junto do Edifício Posto Fronteiriço de Macau do Posto.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 3,
+        "hours": 0
+      },
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-04",
+      "onlineDate": "2026-11-30",
+      "coordinates": [
+        113.538298,
+        22.213314
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3618/2026",
+      "restriction": "limited",
+      "restrictionText": {
+        "zh": "有限度通車",
+        "pt": "Ficará com condicionamentos ao trânsito"
+      },
+      "location": {
+        "zh": "青洲河邊馬路,天竹巷",
+        "pt": "Estrada Marginal da Ilha Verde,Travessa das Dálias"
+      },
+      "reason": {
+        "zh": "CCTV拍攝下水道工作",
+        "pt": "Trabalhos de Inspecção de Esgoto"
+      },
+      "principal": {
+        "zh": "交通事務局",
+        "pt": "DSAT"
+      },
+      "contractor": {
+        "zh": "堅良建設有限公司",
+        "pt": ""
+      },
+      "details": {
+        "zh": "因進行CCTV拍攝下水道工作，2026年12月2日晚上11時至12月3日凌晨1時，以下道路將實施有限度通車：\n介乎街燈棟編號26D04與天竹巷之間的一段青洲河邊馬路。\n天竹巷。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de filmagens de CCTV de esgoto, as seguintes vias ficarão com condicionamentos ao trânsito, das 23H00 do dia 02/12/2026 às 01H00 do dia 03/12/2026:\no troço da Estrada Marginal da Ilha Verde entre a iluminação pública n.o 26D04 e a Travessa das Dálias.\na Travessa das Dália.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 0,
+        "hours": 2
+      },
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-03",
+      "onlineDate": "2026-11-30",
+      "coordinates": [
+        113.535562,
+        22.211328
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3622/2026",
+      "restriction": "closed",
+      "restrictionText": {
+        "zh": "封閉交通",
+        "pt": "Ficará vedado ao trânsito"
+      },
+      "location": {
+        "zh": "多處道路",
+        "pt": "Vários Arruamentos"
+      },
+      "reason": {
+        "zh": "移除天線工作",
+        "pt": "Trabalhos de Remoção de Antenas Colectivas"
+      },
+      "principal": {
+        "zh": "市政署",
+        "pt": "IAM"
+      },
+      "contractor": {
+        "zh": "",
+        "pt": ""
+      },
+      "details": {
+        "zh": "因進行移除天線工作，2026年12月2日上午10時30分至中午12時，相關道路將在警方協助下實施以下臨時交通管制措施：\n封閉交通\n介乎聖方濟各斜巷與富運台之間的一段大三巴街。\n無出口道路\n花王堂街。\n介乎大三巴巷與聖方濟各斜巷之間的一段大三巴街。\n雙向交通\n大三巴斜巷、大三巴巷。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de remoção de antenas colectivas, serão introduzidas alterações provisórias ao trânsito e com apoio policial nas seguintes vias, das 10H30 às 12H00 do dia 02/12/2026:\nFicará vedado ao trânsito\no troço da Rua de S. Paulo entre a Calçada de S. Francisco Xavier e o Pátio Fu Van.\nFicarão sem saída\na Rua de Santo António.\no troço da Rua de S. Paulo entre a Travessa de S. Paulo e a Calçada de S. Francisco Xavier.\nTrânsito nos dois sentidos\na Calçada de S. Paulo, a Travessa de S. Paulo.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 0,
+        "hours": 2
+      },
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-02",
+      "onlineDate": "2026-11-30",
+      "coordinates": [
+        113.53962,
+        22.197771
       ],
       "previousNotice": null
     },
@@ -5204,6 +4884,126 @@
       "coordinates": [
         113.577286,
         22.134237
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3602/2026",
+      "restriction": "limited",
+      "restrictionText": {
+        "zh": "有限度通車",
+        "pt": "Ficará com condicionamentos ao trânsito"
+      },
+      "location": {
+        "zh": "馬場海邊馬路",
+        "pt": "Estrada Marginal do Hipódromo"
+      },
+      "reason": {
+        "zh": "安裝監測系統工作",
+        "pt": "Trabalhos de Instalação de Sistema de Monitorização"
+      },
+      "principal": {
+        "zh": "交通事務局",
+        "pt": "DSAT"
+      },
+      "contractor": {
+        "zh": "南洋資訊有限公司",
+        "pt": "Nam Yeong Tecnologias de Informação Limitada"
+      },
+      "details": {
+        "zh": "因進行安裝監測系統工作，於本年12月3日上午9時30分至下午4時30分，馬場海邊馬路近祐漢新村第二街的路段將在警方協助下實施有限度通車，另准許編號ML-58-06或MW-53-32之其中一部工作車輛，在設置適當交通標誌的條件下，於該處停泊及進行工作。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de instalação de sistema de monitorização, o troço da Estrada Marginal do Hipódromo junto da Rua Dois do Bairro Iao Hon ficará com condicionamentos ao trânsito e com apoio policial, sendo permitido o estacionamento do veículo com a matrícula n.o ML-58-06 ou MW-53-32 no local, apenas um de cada vez, durante a execução dos trabalhos, que deverá estar devidamente sinalizado, das 09H30 às 16H30 do dia 03/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 0,
+        "hours": 7
+      },
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-03",
+      "onlineDate": "2026-12-01",
+      "coordinates": [
+        113.549984,
+        22.210139
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3607/2026",
+      "restriction": "limited",
+      "restrictionText": {
+        "zh": "有限度通車",
+        "pt": "Ficará com condicionamentos ao trânsito"
+      },
+      "location": {
+        "zh": "雅廉訪大馬路,路氹連貫公路",
+        "pt": "Avenida do Ouvidor Arriaga,Estrada do Istmo"
+      },
+      "reason": {
+        "zh": "設置標線及標誌工作",
+        "pt": "Trabalhos de Instalação de Sinalização Horizontal e Vertical"
+      },
+      "principal": {
+        "zh": "交通事務局",
+        "pt": "DSAT"
+      },
+      "contractor": {
+        "zh": "利馬建築工程有限公司",
+        "pt": "Companhia de Construção Imobiliaria Resoma Limitada"
+      },
+      "details": {
+        "zh": "因進行設置標線及標誌工作，於本年12月3日至4日，每日上午9時30分至下午4時30分，相關道路將在警方協助下實施有限度通車︰\n雅廉訪大馬路近幸運閣巴士站 (M101)的路段；\n路氹連貫公路近連貫公路/新濠天地巴士站 (T375)的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de instalação de sinalização horizontal e vertical, as seguintes vias ficarão com condicionamentos ao trânsito e com apoio policial, das 09H30 às 16H30, nos dias 03 a 04/12/2026:\no troço da Avenida do Ouvidor Arriaga junto da paragem de autocarros Edf. Hang Wan Kok (M101);\no troço da Estrada do Istmo junto da paragem de autocarros Est. do Istmo / C.O.D. (T375).\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 1,
+        "hours": 7
+      },
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-04",
+      "onlineDate": "2026-12-01",
+      "coordinates": [
+        113.547517,
+        22.204252
+      ],
+      "previousNotice": null
+    },
+    {
+      "id": "3615/2026",
+      "restriction": "no_parking",
+      "restrictionText": {
+        "zh": "禁止泊車",
+        "pt": "Ficará proibido ao estacionamento"
+      },
+      "location": {
+        "zh": "馬場海邊馬路",
+        "pt": "Estrada Marginal do Hipódromo"
+      },
+      "reason": {
+        "zh": "修剪樹枝工作",
+        "pt": "Trabalhos de Poda de Árvores"
+      },
+      "principal": {
+        "zh": "市政署",
+        "pt": "IAM"
+      },
+      "contractor": {
+        "zh": "",
+        "pt": ""
+      },
+      "details": {
+        "zh": "因進行修剪樹枝工作，於本年12月3日上午9時至4日下午5時，禁止車輛停泊在馬場海邊馬路編號2185 (9-12)的咪錶泊車位，並准許相關輔助車輛，在設置適當交通標誌的條件下，於工作時在該處停泊。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido aos trabalhos de poda de árvores, será proibido o estacionamento nos lugares-parque com parquímetros n.os 2185 (09-12) na Estrada Marginal do Hipódromo, sendo permitido o estacionamento do veículo de apoio no local, durante a execução dos trabalhos, que deverá estar devidamente sinalizado, das 09H00 do dia 03/12/2026 às 17H00 do dia 04/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 1,
+        "hours": 8
+      },
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-04",
+      "onlineDate": "2026-12-01",
+      "coordinates": [
+        113.550866,
+        22.209958
       ],
       "previousNotice": null
     },
@@ -5566,6 +5366,46 @@
         22.160928
       ],
       "previousNotice": "3628/2025"
+    },
+    {
+      "id": "3605/2026",
+      "restriction": "no_parking",
+      "restrictionText": {
+        "zh": "禁止泊車",
+        "pt": "Ficará proibido ao estacionamento"
+      },
+      "location": {
+        "zh": "馬德里街",
+        "pt": "Rua de Madrid"
+      },
+      "reason": {
+        "zh": "設置臨時出入口通道",
+        "pt": "Abertura de um Acesso Provisório"
+      },
+      "principal": {
+        "zh": "公共建設局",
+        "pt": "DSOP"
+      },
+      "contractor": {
+        "zh": "三友建築置業有限公司",
+        "pt": "Companhia de Fomento Predial Sam Yau Ltd"
+      },
+      "details": {
+        "zh": "因繼續設置臨時出入口通道，於2027年1月1日至6月8日，馬德里街維持實施以下臨時交通管制措施：\n禁止泊車\n近金龍中心的旅遊巴泊車位及澳門城市大學留用泊車位；\n近珠光大廈的旅遊巴泊車位；\n禁止車輛停泊編號4109(1-4)的咪錶泊車位，用作設置臨時澳門城市大學留用泊車位；\n禁止車輛停泊編號4110(13-21)的咪錶泊車位，用作設置臨時旅遊巴泊車位。\n有限度通車\n介乎冼星海大馬路與馬濟時總督大馬路之間的一段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
+        "pt": "Devido a abertura de um acesso provisório, serão introduzidas alterações provisórias ao trânsito na Rua de Madrid, do dia 01/01/2027 ao dia 08/06/2027:\nFicarão proibidos de estacionar\nnos lugares-parque de autocarros de turismo e nos lugares-parque de reservado a Universidade de Cidade de Macau junto do Centro Golden Dragon,\nnos lugares-parque de autocarros de turismo junto do Edifício Zhukuan,\nserá proibido o estacionamento nos lugares-parque com parquímetros n.os 4109(01 a 04), para colocação provisória de reservado a Universidade de Cidade de Macau,\nserá proibido o estacionamento nos lugares-parque com parquímetros n.os 4110(13 a 21), para colocação provisória de nos lugares-parque de autocarros de turismo.\nFicará com condicionamentos ao trânsito\no troço entre a Avenida Xian Xing Hai e a Avenida do Governador Jaime Silvério Marques.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
+      },
+      "duration": {
+        "days": 159,
+        "hours": 0
+      },
+      "startDate": "2027-01-01",
+      "endDate": "2027-06-09",
+      "onlineDate": "2026-12-30",
+      "coordinates": [
+        113.55385,
+        22.188228
+      ],
+      "previousNotice": "3146/2025"
     }
   ]
 }
