@@ -51,20 +51,20 @@
     }
   },
   {
-    "id": "NX822-dep-0505",
-    "flightNumber": "NX822",
+    "id": "NX666-dep-0500",
+    "flightNumber": "NX666",
     "airline": {
       "name": "",
       "iata": "NX"
     },
     "type": "departure",
-    "scheduledTime": 505,
+    "scheduledTime": 500,
     "date": "2026-12-04",
     "destination": {
-      "iata": "ICN",
-      "name": "Seoul-Incheon",
-      "bearing": 33.0,
-      "nameCn": "首爾仁川"
+      "iata": "KHH",
+      "name": "Kaohsiung",
+      "bearing": 84.8,
+      "nameCn": "高雄"
     }
   },
   {
@@ -82,40 +82,6 @@
       "name": "Tokyo-Narita",
       "bearing": 53.7,
       "nameCn": "東京成田"
-    }
-  },
-  {
-    "id": "JX329-arr-0575",
-    "flightNumber": "JX329",
-    "airline": {
-      "name": "",
-      "iata": "JX"
-    },
-    "type": "arrival",
-    "scheduledTime": 575,
-    "date": "2026-12-04",
-    "origin": {
-      "iata": "RMQ",
-      "name": "Taichung",
-      "bearing": 70.5,
-      "nameCn": "台中"
-    }
-  },
-  {
-    "id": "NX672-dep-0590",
-    "flightNumber": "NX672",
-    "airline": {
-      "name": "",
-      "iata": "NX"
-    },
-    "type": "departure",
-    "scheduledTime": 590,
-    "date": "2026-12-04",
-    "destination": {
-      "iata": "RMQ",
-      "name": "Taichung",
-      "bearing": 70.5,
-      "nameCn": "台中"
     }
   },
   {
@@ -204,23 +170,6 @@
     }
   },
   {
-    "id": "JX330-dep-0635",
-    "flightNumber": "JX330",
-    "airline": {
-      "name": "",
-      "iata": "JX"
-    },
-    "type": "departure",
-    "scheduledTime": 635,
-    "date": "2026-12-04",
-    "destination": {
-      "iata": "RMQ",
-      "name": "Taichung",
-      "bearing": 70.5,
-      "nameCn": "台中"
-    }
-  },
-  {
     "id": "JX201-arr-0635",
     "flightNumber": "JX201",
     "airline": {
@@ -235,6 +184,23 @@
       "name": "Taipei",
       "bearing": 65.8,
       "nameCn": "台北"
+    }
+  },
+  {
+    "id": "NX371-arr-0640",
+    "flightNumber": "NX371",
+    "airline": {
+      "name": "",
+      "iata": "NX"
+    },
+    "type": "arrival",
+    "scheduledTime": 640,
+    "date": "2026-12-04",
+    "origin": {
+      "iata": "KWE",
+      "name": "Guiyang",
+      "bearing": 306.7,
+      "nameCn": "貴陽"
     }
   },
   {
@@ -272,6 +238,23 @@
     }
   },
   {
+    "id": "Z2094-arr-0655",
+    "flightNumber": "Z2094",
+    "airline": {
+      "name": "",
+      "iata": "Z2"
+    },
+    "type": "arrival",
+    "scheduledTime": 655,
+    "date": "2026-12-04",
+    "origin": {
+      "iata": "MNL",
+      "name": "Manila",
+      "bearing": 136.1,
+      "nameCn": "馬尼拉"
+    }
+  },
+  {
     "id": "NX221-arr-0680",
     "flightNumber": "NX221",
     "airline": {
@@ -286,6 +269,23 @@
       "name": "Hangzhou",
       "bearing": 35.8,
       "nameCn": "杭州"
+    }
+  },
+  {
+    "id": "TW650-dep-0685",
+    "flightNumber": "TW650",
+    "airline": {
+      "name": "",
+      "iata": "TW"
+    },
+    "type": "departure",
+    "scheduledTime": 685,
+    "date": "2026-12-04",
+    "destination": {
+      "iata": "CJU",
+      "name": "Jeju",
+      "bearing": 42.3,
+      "nameCn": "濟州"
     }
   },
   {
@@ -323,20 +323,20 @@
     }
   },
   {
-    "id": "NX182-dep-0705",
-    "flightNumber": "NX182",
+    "id": "Z2095-dep-0705",
+    "flightNumber": "Z2095",
     "airline": {
       "name": "",
-      "iata": "NX"
+      "iata": "Z2"
     },
     "type": "departure",
     "scheduledTime": 705,
     "date": "2026-12-04",
     "destination": {
-      "iata": "CKG",
-      "name": "Chongqing",
-      "bearing": 321.9,
-      "nameCn": "重慶"
+      "iata": "MNL",
+      "name": "Manila",
+      "bearing": 136.1,
+      "nameCn": "馬尼拉"
     }
   },
   {
@@ -405,40 +405,6 @@
       "name": "Taipei",
       "bearing": 65.8,
       "nameCn": "台北"
-    }
-  },
-  {
-    "id": "NX612-dep-0720",
-    "flightNumber": "NX612",
-    "airline": {
-      "name": "",
-      "iata": "NX"
-    },
-    "type": "departure",
-    "scheduledTime": 720,
-    "date": "2026-12-04",
-    "destination": {
-      "iata": "TPE",
-      "name": "Taipei",
-      "bearing": 65.8,
-      "nameCn": "台北"
-    }
-  },
-  {
-    "id": "NX908-dep-0725",
-    "flightNumber": "NX908",
-    "airline": {
-      "name": "",
-      "iata": "NX"
-    },
-    "type": "departure",
-    "scheduledTime": 725,
-    "date": "2026-12-04",
-    "destination": {
-      "iata": "SIN",
-      "name": "Singapore",
-      "bearing": 205.5,
-      "nameCn": "新加坡"
     }
   },
   {
@@ -578,6 +544,23 @@
     }
   },
   {
+    "id": "NX332-dep-0755",
+    "flightNumber": "NX332",
+    "airline": {
+      "name": "",
+      "iata": "NX"
+    },
+    "type": "departure",
+    "scheduledTime": 755,
+    "date": "2026-12-04",
+    "destination": {
+      "iata": "NNG",
+      "name": "Nanning",
+      "bearing": 276.3,
+      "nameCn": "南寧"
+    }
+  },
+  {
     "id": "NX631-arr-0755",
     "flightNumber": "NX631",
     "airline": {
@@ -629,23 +612,6 @@
     }
   },
   {
-    "id": "TW650-dep-0765",
-    "flightNumber": "TW650",
-    "airline": {
-      "name": "",
-      "iata": "TW"
-    },
-    "type": "departure",
-    "scheduledTime": 765,
-    "date": "2026-12-04",
-    "destination": {
-      "iata": "CJU",
-      "name": "Jeju",
-      "bearing": 42.3,
-      "nameCn": "濟州"
-    }
-  },
-  {
     "id": "MU9798-dep-0770",
     "flightNumber": "MU9798",
     "airline": {
@@ -654,23 +620,6 @@
     },
     "type": "departure",
     "scheduledTime": 770,
-    "date": "2026-12-04",
-    "destination": {
-      "iata": "NKG",
-      "name": "Nanjing",
-      "bearing": 24.9,
-      "nameCn": "南京"
-    }
-  },
-  {
-    "id": "NX128-dep-0775",
-    "flightNumber": "NX128",
-    "airline": {
-      "name": "",
-      "iata": "NX"
-    },
-    "type": "departure",
-    "scheduledTime": 775,
     "date": "2026-12-04",
     "destination": {
       "iata": "NKG",
@@ -731,8 +680,8 @@
     }
   },
   {
-    "id": "MU865-arr-0795",
-    "flightNumber": "MU865",
+    "id": "MU5055-arr-0795",
+    "flightNumber": "MU5055",
     "airline": {
       "name": "",
       "iata": "MU"
@@ -741,10 +690,10 @@
     "scheduledTime": 795,
     "date": "2026-12-04",
     "origin": {
-      "iata": "KHN",
-      "name": "Nanchang",
-      "bearing": 16.8,
-      "nameCn": "南昌"
+      "iata": "HFE",
+      "name": "Hefei",
+      "bearing": 18.1,
+      "nameCn": "合肥"
     }
   },
   {
@@ -850,20 +799,20 @@
     }
   },
   {
-    "id": "NX673-arr-0855",
-    "flightNumber": "NX673",
+    "id": "MU5056-dep-0855",
+    "flightNumber": "MU5056",
     "airline": {
       "name": "",
-      "iata": "NX"
+      "iata": "MU"
     },
-    "type": "arrival",
+    "type": "departure",
     "scheduledTime": 855,
     "date": "2026-12-04",
-    "origin": {
-      "iata": "RMQ",
-      "name": "Taichung",
-      "bearing": 70.5,
-      "nameCn": "台中"
+    "destination": {
+      "iata": "HFE",
+      "name": "Hefei",
+      "bearing": 18.1,
+      "nameCn": "合肥"
     }
   },
   {
@@ -1054,6 +1003,23 @@
     }
   },
   {
+    "id": "MF8737-arr-0935",
+    "flightNumber": "MF8737",
+    "airline": {
+      "name": "",
+      "iata": "MF"
+    },
+    "type": "arrival",
+    "scheduledTime": 935,
+    "date": "2026-12-04",
+    "origin": {
+      "iata": "JJN",
+      "name": "Jinjiang",
+      "bearing": 59.0,
+      "nameCn": "晉江"
+    }
+  },
+  {
     "id": "VJ5881-dep-0950",
     "flightNumber": "VJ5881",
     "airline": {
@@ -1207,6 +1173,23 @@
     }
   },
   {
+    "id": "NX331-arr-0985",
+    "flightNumber": "NX331",
+    "airline": {
+      "name": "",
+      "iata": "NX"
+    },
+    "type": "arrival",
+    "scheduledTime": 985,
+    "date": "2026-12-04",
+    "origin": {
+      "iata": "NNG",
+      "name": "Nanning",
+      "bearing": 276.3,
+      "nameCn": "南寧"
+    }
+  },
+  {
     "id": "MU2008-dep-0990",
     "flightNumber": "MU2008",
     "airline": {
@@ -1238,6 +1221,23 @@
       "name": "Beijing-Daxing",
       "bearing": 7.2,
       "nameCn": "北京大興"
+    }
+  },
+  {
+    "id": "MF8738-dep-0995",
+    "flightNumber": "MF8738",
+    "airline": {
+      "name": "",
+      "iata": "MF"
+    },
+    "type": "departure",
+    "scheduledTime": 995,
+    "date": "2026-12-04",
+    "destination": {
+      "iata": "JJN",
+      "name": "Jinjiang",
+      "bearing": 59.0,
+      "nameCn": "晉江"
     }
   },
   {
@@ -1425,6 +1425,23 @@
       "name": "Hangzhou",
       "bearing": 35.8,
       "nameCn": "杭州"
+    }
+  },
+  {
+    "id": "NX616-dep-1045",
+    "flightNumber": "NX616",
+    "airline": {
+      "name": "",
+      "iata": "NX"
+    },
+    "type": "departure",
+    "scheduledTime": 1045,
+    "date": "2026-12-04",
+    "destination": {
+      "iata": "TPE",
+      "name": "Taipei",
+      "bearing": 65.8,
+      "nameCn": "台北"
     }
   },
   {
