@@ -1,6 +1,6 @@
 {
-  "fetchedAtUtc": "2026-12-06T00:27:58.093825+00:00",
-  "exportedAt": "2026-12-06T00:30:19+0800",
+  "fetchedAtUtc": "2026-12-07T00:59:14.655939+00:00",
+  "exportedAt": "2026-12-07T00:30:20+0800",
   "source": {
     "name": "交通事務局 (DSAT) – 工程改道消息",
     "dataset": "https://data.gov.mo/Detail?id=81c17efc-3e92-484e-ab14-de7fa0f90f01",
@@ -2888,46 +2888,6 @@
       "previousNotice": null
     },
     {
-      "id": "3462/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "馬揸度博士大馬路",
-        "pt": "Avenida do Dr. Francisco Vieira Machado"
-      },
-      "reason": {
-        "zh": "搬運及起卸設備工作",
-        "pt": "Trabalhos de Transporte e Carregamento de Equipamento"
-      },
-      "principal": {
-        "zh": "澳門電力股份有限公司",
-        "pt": "CEM"
-      },
-      "contractor": {
-        "zh": "鴻運工程有限公司",
-        "pt": "E & E Empresa de Instalaçòes e Engenharia Lda."
-      },
-      "details": {
-        "zh": "因進行搬運及起卸設備工作，馬揸度博士大馬路將在警方協助下引入以下臨時交通改動措施，另准許編號MM-49-88之工作車輛，在設置適當交通標誌的條件下，於工作時在該處停泊︰\n禁止車輛停泊\n本年11月27日至29日及12月4日至6日\n近中紡工業大廈的路段的電單車泊車位。\n有限度通車\n本年11月28日及12月5日每日下午1時至4時\n近中紡工業大廈的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de transporte e carregamento de equipamento, serão introduzidas alterações temporárias ao trânsito na Avenida do Dr. Francisco Vieira Machado e com apoio policial, sendo permitido o estacionamento do veículo com a matrícula n.o MM-49-88 no local durante a execução dos trabalhos, que deverá estar devidamente sinalizado:\nSerá proibido o estacionamento\nNos dias 27 a 29/11/2026 e 04 a 06/12/2026\nnos lugares-parque de motociclos no troço junto do Edifício Industrial Chong Fong.\nFicará com condicionamentos ao trânsito\nDas 13H00 às 16H00 dos dias 28/11/2026 e 05/12/2026\no troço junto do Edifício Industrial Chong Fong.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 6,
-        "hours": 0
-      },
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-06",
-      "onlineDate": "2026-11-25",
-      "coordinates": [
-        113.557487,
-        22.205358
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "3572/2026",
       "restriction": "no_parking",
       "restrictionText": {
@@ -3164,46 +3124,6 @@
       "coordinates": [
         113.547974,
         22.189035
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3571/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "何賢紳士大馬路,羅理基博士大馬路、馬揸度博士大馬路",
-        "pt": "Avenida do Comendador Ho Yin,Avenida do Dr. Rodrigo Rodrigues Avenida do Dr. Francisco Vieira Machado"
-      },
-      "reason": {
-        "zh": "光纖穿線工作",
-        "pt": "Trabalhos de Lançamento de Cabos Fibra Óptica"
-      },
-      "principal": {
-        "zh": "澳門電訊股份有限公司",
-        "pt": "CTM"
-      },
-      "contractor": {
-        "zh": "-",
-        "pt": "-"
-      },
-      "details": {
-        "zh": "因進行光纖穿線工作，以下道路將實施有限度通車，並准許相關工作車輛，在設置適當交通標誌條件下於工作地點附近短暫停泊：\n本年11月30日至12月5日每日晚上9時至翌日凌晨5時\n馬揸度博士大馬路近御景灣的路段。\n羅理基博士大馬路。\n本年12月4日凌晨1時至5時\n何賢紳士大馬路近澳北變電站及青茂口岸澳門邊境大樓的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido ao trabalhos de lançamento de cabos de fibra óptica, as seguintes vias ficarão com condicionamentos ao trânsito, sendo permitida a paragem momentânea do veículo no local, durante a execução dos trabalhos, que deverá estar devidamente sinalizado:\nDas 21H00 às 05H00 dos dias 30/11/2026 a 05/12/2026\no troço da Avenida do Dr. Francisco Vieira Machado junto da The Bayview.\na Avenida do Dr. Rodrigo Rodrigues.\nDas 01H00 às 05H00 do dia 04/12/2026\no troço da Avenida do Comendador Ho Yin junto do Subestação Macau Norte e do Edifício Posto Fronteiriço de Macau do Posto.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 6,
-        "hours": 0
-      },
-      "startDate": "2026-11-30",
-      "endDate": "2026-12-06",
-      "onlineDate": "2026-11-28",
-      "coordinates": [
-        113.54244,
-        22.213204
       ],
       "previousNotice": null
     },
