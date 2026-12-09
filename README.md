@@ -230,6 +230,8 @@ This will:
 
 The reference fetchers write to `data/bus_reference/`; everything the app loads is written straight to where it is consumed, `public/data/`, and served as-is. There is no intermediate `data/output/` copy to sync.
 
+**Update Bus Routes** checks the route list, DSAT station order, and published service hours and headways daily at 07:37 Macau time. It can update schedules, correct platforms, and add stops that fit between their existing neighbours on the mapped road. New or retired routes, changed road courses, and source disagreements are listed in the Actions run summary for review. The workflow commits validated data together and calls the normal Pages deployment only when files change. Use **Run workflow** with **Report the changes without committing or deploying** to inspect proposed changes first.
+
 </details>
 
 <details>
@@ -328,7 +330,7 @@ Not every layer is equally fresh. LRT and buses are **fully simulated** from pub
 | Layer | Mode | Source | Refresh cadence | Staleness indicator |
 |-------|------|--------|-----------------|---------------------|
 | **LRT** | Simulated | OSM geometry + MLM published per-station timetable | Manual updates following official publications | Schedule-specific API; no live vehicle feed |
-| **Bus** | Simulated | OSM geometry + DSAT published service frequencies, dimmed by a daily service-status scrape | Manual regen (routes) · daily (`service-status.yml`) | DSAT stop snapshot timestamp in `data/bus_reference/dsat_stops.json` (current: 2026-09-02 Macau) |
+| **Bus** | Simulated | OSM geometry and published bus schedules, dimmed by a daily service-status scrape | Daily route and service-status checks; road course changes reviewed separately | See `data/bus_reference/dsat_stops.json` and the Update Bus Routes run summary |
 | **Flights** | Static daily sync | [AviationStack API](https://aviationstack.com/) | Daily around 07:07–07:57 Macau time — `update-flights.yml`; plus a 7-day-ahead timetable — `update-flights-timetable.yml` | `fetchedAtUtc` embedded in `flights.json` / `flights-timetable.json` |
 | **Ferries** | Static monthly sync | TurboJET + CotaiJet timetable pages (scraped) | 1st of month · `update-ferry-schedules.yml` | `fetchedAtUtc` + `effectiveAs` in `ferry-schedules.json` |
 

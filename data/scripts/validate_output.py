@@ -25,7 +25,7 @@ import re
 import sys
 from pathlib import Path
 
-from route_offsets import MAX_STOP_TO_ROUTE_M, distance_m2
+from route_offsets import MAX_STOP_TO_ROUTE_M, distance_m2, geometry_key
 
 # repo/data/scripts/validate_output.py -> repo
 REPO = Path(__file__).resolve().parents[2]
@@ -278,11 +278,7 @@ def check_bus_road_profile(errs, ctx, profile, coords):
     if not isinstance(profile, dict) or profile.get("version") != 1:
         errs.append(f"{ctx}: invalid roadProfile version")
         return
-    value = 2166136261
-    for point in coords:
-        for component in point:
-            value = ((value ^ math.floor(component * 1e6 + 0.5)) * 16777619) & 0xffffffff
-    if profile.get("geometryKey") != f"{len(coords)}:{value:08x}":
+    if profile.get("geometryKey") != geometry_key(coords):
         errs.append(f"{ctx}: stale roadProfile; run node scripts/build-bus-road-profile.mjs")
     if not isinstance(profile.get("fetchedAtUtc"), str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z", profile["fetchedAtUtc"]):
         errs.append(f"{ctx}: invalid roadProfile fetchedAtUtc")

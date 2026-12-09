@@ -51,12 +51,16 @@ describe('terminal data generation', () => {
       }
     }
   })
-  it('keeps MT2 adjacent stop locations while replacing the misplaced approach vertex', () => {
+  it('keeps the MT2 approach and its next Taipa stop after the terminal patch', () => {
     const route = load('../public/data/bus-routes.json').find(r => r.id === 'MT2')
-    expect(route.geometry.geometry.coordinates[route.stopOffsets[2]]).toEqual([113.548399, 22.16412])
-    expect(route.stopsForward.slice(0, 3)).toEqual(['M268', 'M172/12', 'T330/4'])
+    const dsat = load('../data/bus_reference/dsat_stops.json').routes.MT2.forward
+    expect(route.stopsForward.slice(0, 3)).toEqual(['M268', 'M172/12', dsat[2]])
+    expect(dsat[2].split('/')[0]).toBe('T330')
     const inside = p => p[0] > 113.5424 && p[0] < 113.5443 && p[1] > 22.1876 && p[1] < 22.1902
     const coords = route.geometry.geometry.coordinates
+    const [lng, lat] = coords[route.stopOffsets[2]]
+    const stop = load('../public/data/bus-stops.json').find(s => s.id === dsat[2])
+    expect(Math.hypot((lng - stop.coordinates[0]) * 103_000, (lat - stop.coordinates[1]) * 111_000)).toBeLessThan(45)
     expect(coords.filter((p, i) => inside(p) && (!i || !inside(coords[i - 1])))).toHaveLength(2)
   })
   it('matches all three 25AX terminal visits without altering its concatenated service stops', () => {

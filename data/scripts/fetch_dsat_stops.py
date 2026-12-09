@@ -33,6 +33,7 @@ Notes
 """
 
 import json
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -71,8 +72,16 @@ def fetch_direction(route_id: str, direction: int) -> tuple[list[str], bool]:
             payload = r.json()
             if payload.get("header") != "000":
                 return [], False
-            route_info = payload.get("data", {}).get("routeInfo", []) or []
-            return [s.get("staCode", "") for s in route_info if s.get("staCode")], True
+            route_info = payload.get("data", {}).get("routeInfo")
+            if route_info is None:
+                return [], True
+            if not isinstance(route_info, list) or any(
+                not isinstance(stop, dict)
+                or not re.fullmatch(r"[A-Z][0-9]+(?:/[0-9]+)?", str(stop.get("staCode", "")))
+                for stop in route_info
+            ):
+                return [], False
+            return [s["staCode"] for s in route_info], True
         except Exception as e:
             last_err = e
             if attempt < RETRIES:

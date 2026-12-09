@@ -36,24 +36,21 @@ def get_route_list() -> list[dict]:
     text = raw.decode("utf-8", errors="replace")
     soup = BeautifulSoup(text, "html.parser")
 
-    routes = []
-    # Route cards: <a href="route/1/0"> containing route number and description
+    routes = {}
+    # Cards can use locale-prefixed paths and put the label on a single line.
     for a in soup.find_all("a", href=True):
         href = a.get("href", "")
-        m = re.match(r"route/([^/]+)/0$", href)
+        m = re.fullmatch(r"(?:(?:/zh/)|/)?route/([A-Z0-9]+)/0", href)
         if not m:
             continue
         route_no = m.group(1)
-        lines = [l.strip() for l in a.get_text().split("\n") if l.strip()]
-        if len(lines) >= 2:
-            description = lines[1]
-        elif len(lines) == 1:
-            description = ""
-        else:
+        label = a.get_text(" ", strip=True)
+        number, _, description = label.partition(" ")
+        if number != route_no:
             continue
-        routes.append({"id": route_no, "description": description})
+        routes[route_no] = {"id": route_no, "description": description.strip()}
 
-    return routes
+    return list(routes.values())
 
 
 def parse_route_page(raw: bytes, route_no: str, direction: int) -> dict | None:

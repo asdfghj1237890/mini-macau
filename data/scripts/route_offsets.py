@@ -19,6 +19,15 @@ METERS_PER_DEG_LNG = 111_320.0
 MAX_STOP_TO_ROUTE_M = 150.0
 
 
+def geometry_key(coords: list[list[float]]) -> str:
+    """Match the road profile and junction fingerprint used by the frontend."""
+    value = 2166136261
+    for point in coords:
+        for component in point:
+            value = ((value ^ math.floor(component * 1e6 + 0.5)) * 16777619) & 0xffffffff
+    return f"{len(coords)}:{value:08x}"
+
+
 class StopOffsetError(ValueError):
     """Raised when stops cannot be aligned safely to a route geometry."""
 

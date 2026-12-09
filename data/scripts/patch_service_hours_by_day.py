@@ -45,6 +45,7 @@ def period_buckets(period: str) -> tuple[bool, bool, bool]:
     )
     is_sun = (
         "星期日及公眾假期" in p
+        or "星期日及強制性假日" in p
         or "星期六、日" in p
         or p == "每日"
     )
