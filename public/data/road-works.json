@@ -1,6 +1,6 @@
 {
-  "fetchedAtUtc": "2026-12-08T06:10:29.970690+00:00",
-  "exportedAt": "2026-12-08T00:30:20+0800",
+  "fetchedAtUtc": "2026-12-09T03:49:14.271921+00:00",
+  "exportedAt": "2026-12-09T00:30:20+0800",
   "source": {
     "name": "交通事務局 (DSAT) – 工程改道消息",
     "dataset": "https://data.gov.mo/Detail?id=81c17efc-3e92-484e-ab14-de7fa0f90f01",
@@ -406,46 +406,6 @@
         22.207571
       ],
       "previousNotice": "2341/2025"
-    },
-    {
-      "id": "1645/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "氹仔奧林匹克大馬路",
-        "pt": "Avenida Olímpica na Ilha da Taipa"
-      },
-      "reason": {
-        "zh": "氹仔舊城區雨水泵站及下水道工程-第三期",
-        "pt": "Obra de Reordenamento de Esgoto"
-      },
-      "principal": {
-        "zh": "公共建設局",
-        "pt": "DSOP"
-      },
-      "contractor": {
-        "zh": "長江建築有限公司",
-        "pt": "Cheong Kong Construction Co. Ltd."
-      },
-      "details": {
-        "zh": "因進行氹仔舊城區雨水泵站及下水道工程(第二階段)，於本年6月13日至12月8日，氹仔奧林匹克大馬路維持以下臨時交通措施︰\n臨時停用巴士站\n澳門運動場(T324)。\n設置臨時巴士站\n近奧林匹克體育中心的路段。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido à obra de estação elevatória de águas pluviais e saneamento na zona antiga da Taipa (2ª fase), serão introduzidas alterações temporárias ao trânsito na Avenida Olímpica na Ilha da Taipa, nos dias 13/06/2026 a 08/12/2026:\nSerá desactiva provisória de paragem de autocarros públicos\nEstádio de Macau (T324).\nColocação provisória de paragem de autocarros públicos\no troço junto da Centro Desportivo Olímpico.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 178,
-        "hours": 9
-      },
-      "startDate": "2026-06-13",
-      "endDate": "2026-12-08",
-      "onlineDate": "2026-06-11",
-      "coordinates": [
-        113.555227,
-        22.155256
-      ],
-      "previousNotice": null
     },
     {
       "id": "1692/2026",
@@ -2164,46 +2124,6 @@
       "coordinates": [
         113.541729,
         22.208752
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3441/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "湖畔南街",
-        "pt": "Rua Sul de Entre Lagos"
-      },
-      "reason": {
-        "zh": "設置臨時出入口通道",
-        "pt": "Abertura de um Acesso Provisório"
-      },
-      "principal": {
-        "zh": "旅遊局",
-        "pt": "Direcção dos Serviços de Turismo"
-      },
-      "contractor": {
-        "zh": "",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因配合旅遊局舉辦美食節而設置臨時出入口通道的關係，於本年11月20日至12月8日，湖畔南街近燈柱編號11B03的路段將實施有限度通車。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido à abertura de um Acesso Provisório, com a realização do Festival de Gastronomia organizado pela Direcção dos Serviços de Turismo, serão introduzidos condicionamentos ao trânsito no troço da Rua Sul de Entre Lagos junto do poste de iluminação pública n.º 11B03, nos dias 20/11/2026 a 08/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 19,
-        "hours": 0
-      },
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-08",
-      "onlineDate": "2026-11-18",
-      "coordinates": [
-        113.538245,
-        22.182673
       ],
       "previousNotice": null
     },
