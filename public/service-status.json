@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-11",
-  "fetchedAtUtc": "2026-12-10T19:22:15.452625+00:00",
-  "dayOfWeek": 4,
-  "dayCategory": "weekday",
+  "date": "2026-12-12",
+  "fetchedAtUtc": "2026-12-11T20:35:29.653558+00:00",
+  "dayOfWeek": 5,
+  "dayCategory": "saturday",
   "isHoliday": false,
   "totalRoutes": 91,
-  "inactive": [],
+  "inactive": [
+    "25AX",
+    "2AS",
+    "5X",
+    "701XS",
+    "71S",
+    "H2",
+    "MT5"
+  ],
   "errors": []
 }
