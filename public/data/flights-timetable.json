@@ -33,7 +33,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX856-dep-2026-12-17-0495",
@@ -123,7 +123,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX201-arr-2026-12-17-0585",
@@ -213,7 +213,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX657-arr-2026-12-17-0625",
@@ -231,7 +231,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR829-arr-2026-12-17-0630",
@@ -483,7 +483,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "BR801-arr-2026-12-17-0715",
@@ -501,7 +501,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "ZH9097-arr-2026-12-17-0725",
@@ -555,7 +555,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A321"
   },
   {
     "id": "AK188-arr-2026-12-17-0740",
@@ -627,7 +627,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX631-arr-2026-12-17-0755",
@@ -645,7 +645,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "FM817-arr-2026-12-17-0760",
@@ -699,7 +699,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "AK189-dep-2026-12-17-0780",
@@ -753,7 +753,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU5055-arr-2026-12-17-0795",
@@ -789,7 +789,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "FM806-dep-2026-12-17-0805",
@@ -915,7 +915,7 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX995-arr-2026-12-17-0875",
@@ -933,7 +933,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "MF8682-dep-2026-12-17-0880",
@@ -1059,7 +1059,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "MF8737-arr-2026-12-17-0935",
@@ -1131,7 +1131,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX005-arr-2026-12-17-0965",
@@ -1185,7 +1185,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "VJ5884-arr-2026-12-17-0980",
@@ -1329,7 +1329,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX855-arr-2026-12-17-1030",
@@ -1563,7 +1563,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX387-arr-2026-12-17-1090",
@@ -1581,7 +1581,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX986-dep-2026-12-17-1095",
@@ -1653,7 +1653,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "VU8501-arr-2026-12-17-1115",
@@ -1761,7 +1761,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "NX127-arr-2026-12-17-1140",
@@ -1779,7 +1779,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX977-arr-2026-12-17-1145",
@@ -1959,7 +1959,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "Z2093-dep-2026-12-17-1205",
@@ -1995,7 +1995,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR806-dep-2026-12-17-1215",
@@ -2013,7 +2013,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "TW642-dep-2026-12-17-1220",
@@ -2067,7 +2067,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX659-arr-2026-12-17-1230",
@@ -2085,7 +2085,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "JX206-dep-2026-12-17-1235",
@@ -2157,7 +2157,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "5J362-arr-2026-12-17-1285",
@@ -2283,7 +2283,7 @@
       "bearing": 264.1,
       "nameCn": "河內"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX985-arr-2026-12-17-1380",
@@ -2301,7 +2301,7 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX009-arr-2026-12-17-1390",
@@ -2355,7 +2355,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX856-dep-2026-12-18-0495",
@@ -2463,7 +2463,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX329-arr-2026-12-18-0575",
@@ -2499,7 +2499,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TW641-arr-2026-12-18-0600",
@@ -2571,7 +2571,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX657-arr-2026-12-18-0625",
@@ -2589,7 +2589,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX330-dep-2026-12-18-0635",
@@ -2787,7 +2787,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "BR801-arr-2026-12-18-0715",
@@ -2805,7 +2805,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "NX612-dep-2026-12-18-0720",
@@ -2823,7 +2823,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A320"
   },
   {
     "id": "NX908-dep-2026-12-18-0725",
@@ -2841,7 +2841,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "ZH9097-arr-2026-12-18-0725",
@@ -2895,7 +2895,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A321"
   },
   {
     "id": "AK188-arr-2026-12-18-0740",
@@ -3021,7 +3021,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "AK189-dep-2026-12-18-0780",
@@ -3075,7 +3075,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU865-arr-2026-12-18-0795",
@@ -3111,7 +3111,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "FM806-dep-2026-12-18-0805",
@@ -3273,7 +3273,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "MF8682-dep-2026-12-18-0880",
@@ -3399,7 +3399,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "VJ5881-dep-2026-12-18-0950",
@@ -3615,7 +3615,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX992-dep-2026-12-18-1000",
@@ -3759,7 +3759,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX660-dep-2026-12-18-1030",
@@ -3939,7 +3939,7 @@
       "bearing": 59.2,
       "nameCn": "廈門"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ6081-arr-2026-12-18-1065",
@@ -4119,7 +4119,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX387-arr-2026-12-18-1090",
@@ -4137,7 +4137,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX986-dep-2026-12-18-1095",
@@ -4173,7 +4173,7 @@
       "bearing": 41.0,
       "nameCn": "寧波"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "MF8720-dep-2026-12-18-1100",
@@ -4209,7 +4209,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MF8672-dep-2026-12-18-1110",
@@ -4353,7 +4353,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "VZ3733-dep-2026-12-18-1140",
@@ -4389,7 +4389,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX120-dep-2026-12-18-1150",
@@ -4569,7 +4569,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "Z2093-dep-2026-12-18-1205",
@@ -4605,7 +4605,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR834-dep-2026-12-18-1210",
@@ -4641,7 +4641,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU9991-arr-2026-12-18-1220",
@@ -4677,7 +4677,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "TW649-arr-2026-12-18-1225",
@@ -4785,7 +4785,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX659-arr-2026-12-18-1275",
@@ -4821,7 +4821,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "5J362-arr-2026-12-18-1285",
@@ -4893,7 +4893,7 @@
       "bearing": 59.2,
       "nameCn": "廈門"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A320"
   },
   {
     "id": "SL371-dep-2026-12-18-1325",
@@ -4983,7 +4983,7 @@
       "bearing": 264.1,
       "nameCn": "河內"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX985-arr-2026-12-18-1380",
@@ -5001,7 +5001,7 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX009-arr-2026-12-18-1390",
@@ -5091,7 +5091,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX002-dep-2026-12-19-0490",
@@ -5109,7 +5109,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX856-dep-2026-12-19-0495",
@@ -5217,7 +5217,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX672-dep-2026-12-19-0590",
@@ -5235,7 +5235,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TW641-arr-2026-12-19-0600",
@@ -5325,7 +5325,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX657-arr-2026-12-19-0625",
@@ -5343,7 +5343,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX201-arr-2026-12-19-0635",
@@ -5613,7 +5613,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "BR801-arr-2026-12-19-0715",
@@ -5631,7 +5631,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "NX612-dep-2026-12-19-0720",
@@ -5649,7 +5649,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A320"
   },
   {
     "id": "NX665-arr-2026-12-19-0720",
@@ -5685,7 +5685,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "ZH9097-arr-2026-12-19-0725",
@@ -5739,7 +5739,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX388-dep-2026-12-19-0740",
@@ -5757,7 +5757,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A321"
   },
   {
     "id": "AK188-arr-2026-12-19-0740",
@@ -5793,7 +5793,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A20N"
   },
   {
     "id": "FM805-arr-2026-12-19-0745",
@@ -5829,7 +5829,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX162-dep-2026-12-19-0760",
@@ -5901,7 +5901,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "AK189-dep-2026-12-19-0780",
@@ -5955,7 +5955,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU5055-arr-2026-12-19-0795",
@@ -6135,7 +6135,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "MF8682-dep-2026-12-19-0880",
@@ -6261,7 +6261,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "MF8737-arr-2026-12-19-0935",
@@ -6387,7 +6387,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A20N"
   },
   {
     "id": "VJ5884-arr-2026-12-19-0980",
@@ -6459,7 +6459,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX992-dep-2026-12-19-1000",
@@ -6549,7 +6549,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX855-arr-2026-12-19-1030",
@@ -6729,7 +6729,7 @@
       "bearing": 59.2,
       "nameCn": "廈門"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ6081-arr-2026-12-19-1065",
@@ -6873,7 +6873,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX387-arr-2026-12-19-1090",
@@ -6891,7 +6891,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX986-dep-2026-12-19-1095",
@@ -6927,7 +6927,7 @@
       "bearing": 41.0,
       "nameCn": "寧波"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "MF8720-dep-2026-12-19-1100",
@@ -6963,7 +6963,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "JX331-arr-2026-12-19-1110",
@@ -7107,7 +7107,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "NX127-arr-2026-12-19-1140",
@@ -7125,7 +7125,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX120-dep-2026-12-19-1150",
@@ -7269,7 +7269,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "Z2093-dep-2026-12-19-1205",
@@ -7305,7 +7305,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR834-dep-2026-12-19-1210",
@@ -7341,7 +7341,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "TW642-dep-2026-12-19-1220",
@@ -7395,7 +7395,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX206-dep-2026-12-19-1235",
@@ -7503,7 +7503,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX658-dep-2026-12-19-1285",
@@ -7521,7 +7521,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "5J362-arr-2026-12-19-1285",
@@ -7593,7 +7593,7 @@
       "bearing": 59.2,
       "nameCn": "廈門"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A320"
   },
   {
     "id": "SL371-dep-2026-12-19-1325",
@@ -7683,7 +7683,7 @@
       "bearing": 264.1,
       "nameCn": "河內"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX985-arr-2026-12-19-1380",
@@ -7701,7 +7701,7 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX009-arr-2026-12-19-1390",
@@ -7791,7 +7791,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX002-dep-2026-12-20-0490",
@@ -7809,7 +7809,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX856-dep-2026-12-20-0495",
@@ -7917,7 +7917,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX672-dep-2026-12-20-0590",
@@ -7935,7 +7935,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TW641-arr-2026-12-20-0600",
@@ -8025,7 +8025,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX657-arr-2026-12-20-0625",
@@ -8043,7 +8043,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR829-arr-2026-12-20-0630",
@@ -8295,7 +8295,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "BR801-arr-2026-12-20-0715",
@@ -8313,7 +8313,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "NX612-dep-2026-12-20-0720",
@@ -8331,7 +8331,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A320"
   },
   {
     "id": "NX908-dep-2026-12-20-0725",
@@ -8349,7 +8349,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "ZH9097-arr-2026-12-20-0725",
@@ -8403,7 +8403,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX388-dep-2026-12-20-0740",
@@ -8421,7 +8421,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A321"
   },
   {
     "id": "AK188-arr-2026-12-20-0740",
@@ -8457,7 +8457,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A20N"
   },
   {
     "id": "FM805-arr-2026-12-20-0745",
@@ -8493,7 +8493,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX162-dep-2026-12-20-0760",
@@ -8619,7 +8619,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU865-arr-2026-12-20-0795",
@@ -8655,7 +8655,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "FM806-dep-2026-12-20-0805",
@@ -8817,7 +8817,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "MF8682-dep-2026-12-20-0880",
@@ -8961,7 +8961,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "VJ5881-dep-2026-12-20-0950",
@@ -9105,7 +9105,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A20N"
   },
   {
     "id": "VJ5884-arr-2026-12-20-0980",
@@ -9195,7 +9195,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX992-dep-2026-12-20-1000",
@@ -9321,7 +9321,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX660-dep-2026-12-20-1030",
@@ -9537,7 +9537,7 @@
       "bearing": 59.2,
       "nameCn": "廈門"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ6081-arr-2026-12-20-1065",
@@ -9681,7 +9681,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX387-arr-2026-12-20-1090",
@@ -9699,7 +9699,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX986-dep-2026-12-20-1095",
@@ -9735,7 +9735,7 @@
       "bearing": 41.0,
       "nameCn": "寧波"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "MF8720-dep-2026-12-20-1100",
@@ -9771,7 +9771,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MF8672-dep-2026-12-20-1110",
@@ -9897,7 +9897,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "VZ3733-dep-2026-12-20-1140",
@@ -10059,7 +10059,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "VU8515-arr-2026-12-20-1195",
@@ -10113,7 +10113,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR806-dep-2026-12-20-1215",
@@ -10131,7 +10131,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU9991-arr-2026-12-20-1220",
@@ -10167,7 +10167,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "TW649-arr-2026-12-20-1225",
@@ -10293,7 +10293,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX659-arr-2026-12-20-1275",
@@ -10329,7 +10329,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "5J362-arr-2026-12-20-1285",
@@ -10401,7 +10401,7 @@
       "bearing": 59.2,
       "nameCn": "廈門"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A320"
   },
   {
     "id": "SL371-dep-2026-12-20-1325",
@@ -10491,7 +10491,7 @@
       "bearing": 264.1,
       "nameCn": "河內"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX985-arr-2026-12-20-1380",
@@ -10509,7 +10509,7 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX009-arr-2026-12-20-1390",
@@ -10599,7 +10599,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX996-dep-2026-12-21-0485",
@@ -10617,7 +10617,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX002-dep-2026-12-21-0490",
@@ -10635,7 +10635,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX856-dep-2026-12-21-0495",
@@ -10671,7 +10671,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ5013-arr-2026-12-21-0505",
@@ -10707,7 +10707,7 @@
       "bearing": 48.8,
       "nameCn": "福岡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ6082-dep-2026-12-21-0565",
@@ -10743,7 +10743,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX329-arr-2026-12-21-0575",
@@ -10797,7 +10797,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TW641-arr-2026-12-21-0600",
@@ -10833,7 +10833,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "NX936-dep-2026-12-21-0620",
@@ -10851,7 +10851,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FD775-arr-2026-12-21-0620",
@@ -10887,7 +10887,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX657-arr-2026-12-21-0625",
@@ -10905,7 +10905,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR829-arr-2026-12-21-0630",
@@ -11067,7 +11067,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "BR830-dep-2026-12-21-0695",
@@ -11157,7 +11157,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "BR801-arr-2026-12-21-0715",
@@ -11175,7 +11175,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "NX612-dep-2026-12-21-0720",
@@ -11193,7 +11193,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX908-dep-2026-12-21-0725",
@@ -11211,7 +11211,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A20N"
   },
   {
     "id": "ZH9097-arr-2026-12-21-0725",
@@ -11265,7 +11265,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A321"
   },
   {
     "id": "AK188-arr-2026-12-21-0740",
@@ -11301,7 +11301,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "FM805-arr-2026-12-21-0745",
@@ -11337,7 +11337,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX162-dep-2026-12-21-0760",
@@ -11409,7 +11409,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "AK189-dep-2026-12-21-0780",
@@ -11463,7 +11463,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU5055-arr-2026-12-21-0795",
@@ -11499,7 +11499,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FM806-dep-2026-12-21-0805",
@@ -11643,7 +11643,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "7C6001-arr-2026-12-21-0860",
@@ -11679,7 +11679,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "MF8682-dep-2026-12-21-0880",
@@ -11841,7 +11841,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "VJ5881-dep-2026-12-21-0950",
@@ -11931,7 +11931,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "AK186-arr-2026-12-21-0970",
@@ -11985,7 +11985,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "VJ5884-arr-2026-12-21-0980",
@@ -12021,7 +12021,7 @@
       "bearing": 48.8,
       "nameCn": "福岡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "MU2008-dep-2026-12-21-0990",
@@ -12075,7 +12075,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX992-dep-2026-12-21-1000",
@@ -12237,7 +12237,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX855-arr-2026-12-21-1030",
@@ -12309,7 +12309,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FD764-arr-2026-12-21-1045",
@@ -12381,7 +12381,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "ZH9090-dep-2026-12-21-1060",
@@ -12561,7 +12561,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX986-dep-2026-12-21-1095",
@@ -12651,7 +12651,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MF8672-dep-2026-12-21-1110",
@@ -12705,7 +12705,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TR905-dep-2026-12-21-1130",
@@ -12759,7 +12759,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "NX127-arr-2026-12-21-1140",
@@ -12777,7 +12777,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX120-dep-2026-12-21-1150",
@@ -12903,7 +12903,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX007-arr-2026-12-21-1190",
@@ -12939,7 +12939,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "VU8515-arr-2026-12-21-1195",
@@ -13011,7 +13011,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR806-dep-2026-12-21-1215",
@@ -13029,7 +13029,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "TW642-dep-2026-12-21-1220",
@@ -13209,7 +13209,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A20N"
   },
   {
     "id": "NX659-arr-2026-12-21-1275",
@@ -13227,7 +13227,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX658-dep-2026-12-21-1285",
@@ -13245,7 +13245,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "5J362-arr-2026-12-21-1285",
@@ -13335,7 +13335,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "5J363-dep-2026-12-21-1345",
@@ -13371,7 +13371,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX949-arr-2026-12-21-1375",
@@ -13389,7 +13389,7 @@
       "bearing": 264.1,
       "nameCn": "河內"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX985-arr-2026-12-21-1380",
@@ -13407,7 +13407,7 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX991-arr-2026-12-21-1400",
@@ -13443,7 +13443,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX632-dep-2026-12-22-0480",
@@ -13461,7 +13461,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX996-dep-2026-12-22-0485",
@@ -13479,7 +13479,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX856-dep-2026-12-22-0495",
@@ -13515,7 +13515,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX822-dep-2026-12-22-0505",
@@ -13533,7 +13533,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ5013-arr-2026-12-22-0505",
@@ -13587,7 +13587,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX672-dep-2026-12-22-0590",
@@ -13605,7 +13605,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TW641-arr-2026-12-22-0600",
@@ -13641,7 +13641,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "NX936-dep-2026-12-22-0620",
@@ -13659,7 +13659,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FD775-arr-2026-12-22-0620",
@@ -13695,7 +13695,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX657-arr-2026-12-22-0625",
@@ -13713,7 +13713,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX3201-arr-2026-12-22-0635",
@@ -13857,7 +13857,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "KR503-arr-2026-12-22-0695",
@@ -13893,7 +13893,7 @@
       "bearing": 212.4,
       "nameCn": "吉隆坡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A20N"
   },
   {
     "id": "JX202-dep-2026-12-22-0700",
@@ -14001,7 +14001,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "BR801-arr-2026-12-22-0715",
@@ -14019,7 +14019,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "NX612-dep-2026-12-22-0720",
@@ -14037,7 +14037,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX665-arr-2026-12-22-0720",
@@ -14073,7 +14073,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A20N"
   },
   {
     "id": "ZH9097-arr-2026-12-22-0725",
@@ -14127,7 +14127,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A321"
   },
   {
     "id": "AK188-arr-2026-12-22-0740",
@@ -14163,7 +14163,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "FM805-arr-2026-12-22-0745",
@@ -14217,7 +14217,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX162-dep-2026-12-22-0760",
@@ -14289,7 +14289,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "AK189-dep-2026-12-22-0780",
@@ -14343,7 +14343,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU5055-arr-2026-12-22-0795",
@@ -14523,7 +14523,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "7C6001-arr-2026-12-22-0860",
@@ -14559,7 +14559,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "MF8682-dep-2026-12-22-0880",
@@ -14688,6 +14688,24 @@
     "aircraftType": "A321"
   },
   {
+    "id": "NX008-dep-2026-12-22-0925",
+    "flightNumber": "NX008",
+    "airline": {
+      "name": "",
+      "iata": "NX"
+    },
+    "type": "departure",
+    "scheduledTime": 925,
+    "date": "2026-12-22",
+    "destination": {
+      "iata": "PEK",
+      "name": "Beijing",
+      "bearing": 7.4,
+      "nameCn": "北京首都"
+    },
+    "aircraftType": "A321"
+  },
+  {
     "id": "MU2007-arr-2026-12-22-0930",
     "flightNumber": "MU2007",
     "airline": {
@@ -14703,7 +14721,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "MF8737-arr-2026-12-22-0935",
@@ -14793,7 +14811,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "VU8568-dep-2026-12-22-0975",
@@ -14829,7 +14847,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "VJ5884-arr-2026-12-22-0980",
@@ -14919,7 +14937,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX992-dep-2026-12-22-1000",
@@ -15081,7 +15099,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FD764-arr-2026-12-22-1045",
@@ -15135,7 +15153,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "ZH9090-dep-2026-12-22-1060",
@@ -15333,7 +15351,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX986-dep-2026-12-22-1095",
@@ -15423,7 +15441,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "CZ5014-dep-2026-12-22-1120",
@@ -15477,7 +15495,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TR905-dep-2026-12-22-1130",
@@ -15513,7 +15531,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "NX127-arr-2026-12-22-1140",
@@ -15531,7 +15549,7 @@
       "bearing": 24.9,
       "nameCn": "南京"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX120-dep-2026-12-22-1150",
@@ -15657,7 +15675,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "VU8515-arr-2026-12-22-1195",
@@ -15711,7 +15729,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR834-dep-2026-12-22-1210",
@@ -15747,7 +15765,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU9991-arr-2026-12-22-1220",
@@ -15927,7 +15945,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A20N"
   },
   {
     "id": "NX658-dep-2026-12-22-1285",
@@ -15945,7 +15963,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "5J362-arr-2026-12-22-1285",
@@ -16071,7 +16089,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "5J363-dep-2026-12-22-1345",
@@ -16107,7 +16125,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX949-arr-2026-12-22-1375",
@@ -16125,7 +16143,7 @@
       "bearing": 264.1,
       "nameCn": "河內"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX985-arr-2026-12-22-1380",
@@ -16143,7 +16161,25 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
+  },
+  {
+    "id": "NX009-arr-2026-12-22-1390",
+    "flightNumber": "NX009",
+    "airline": {
+      "name": "",
+      "iata": "NX"
+    },
+    "type": "arrival",
+    "scheduledTime": 1390,
+    "date": "2026-12-22",
+    "origin": {
+      "iata": "PEK",
+      "name": "Beijing",
+      "bearing": 7.4,
+      "nameCn": "北京首都"
+    },
+    "aircraftType": "A321"
   },
   {
     "id": "NX991-arr-2026-12-22-1400",
@@ -16179,7 +16215,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX632-dep-2026-12-23-0480",
@@ -16197,7 +16233,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX996-dep-2026-12-23-0485",
@@ -16215,7 +16251,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX856-dep-2026-12-23-0495",
@@ -16251,7 +16287,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX822-dep-2026-12-23-0505",
@@ -16269,7 +16305,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ5013-arr-2026-12-23-0505",
@@ -16305,7 +16341,7 @@
       "bearing": 48.8,
       "nameCn": "福岡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "CZ6082-dep-2026-12-23-0565",
@@ -16341,7 +16377,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "JX201-arr-2026-12-23-0585",
@@ -16377,7 +16413,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TW641-arr-2026-12-23-0600",
@@ -16413,7 +16449,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "NX936-dep-2026-12-23-0620",
@@ -16431,7 +16467,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FD775-arr-2026-12-23-0620",
@@ -16467,7 +16503,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX657-arr-2026-12-23-0625",
@@ -16485,7 +16521,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX371-arr-2026-12-23-0640",
@@ -16611,7 +16647,7 @@
       "bearing": 33.0,
       "nameCn": "首爾仁川"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX111-arr-2026-12-23-0700",
@@ -16701,7 +16737,7 @@
       "bearing": 7.4,
       "nameCn": "北京首都"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "BR801-arr-2026-12-23-0715",
@@ -16719,7 +16755,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "NX612-dep-2026-12-23-0720",
@@ -16737,7 +16773,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX665-arr-2026-12-23-0720",
@@ -16773,7 +16809,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A20N"
   },
   {
     "id": "ZH9097-arr-2026-12-23-0725",
@@ -16827,7 +16863,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A321"
   },
   {
     "id": "AK188-arr-2026-12-23-0740",
@@ -16863,7 +16899,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "FM805-arr-2026-12-23-0745",
@@ -16899,7 +16935,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX162-dep-2026-12-23-0760",
@@ -17007,7 +17043,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MU865-arr-2026-12-23-0795",
@@ -17043,7 +17079,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FM806-dep-2026-12-23-0805",
@@ -17187,7 +17223,7 @@
       "bearing": 70.5,
       "nameCn": "台中"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "7C6001-arr-2026-12-23-0860",
@@ -17223,7 +17259,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A321"
   },
   {
     "id": "MF8682-dep-2026-12-23-0880",
@@ -17385,7 +17421,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "VJ5881-dep-2026-12-23-0950",
@@ -17475,7 +17511,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "AK186-arr-2026-12-23-0970",
@@ -17529,7 +17565,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "VJ5884-arr-2026-12-23-0980",
@@ -17565,7 +17601,7 @@
       "bearing": 48.8,
       "nameCn": "福岡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "MU2008-dep-2026-12-23-0990",
@@ -17619,7 +17655,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX992-dep-2026-12-23-1000",
@@ -17835,7 +17871,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "FD764-arr-2026-12-23-1045",
@@ -17907,7 +17943,7 @@
       "bearing": 237.4,
       "nameCn": "曼谷"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "ZH9090-dep-2026-12-23-1060",
@@ -18123,7 +18159,7 @@
       "bearing": 316.3,
       "nameCn": "成都"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX986-dep-2026-12-23-1095",
@@ -18195,7 +18231,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "MF8672-dep-2026-12-23-1110",
@@ -18285,7 +18321,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "TR905-dep-2026-12-23-1130",
@@ -18339,7 +18375,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "VZ3733-dep-2026-12-23-1140",
@@ -18501,7 +18537,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX007-arr-2026-12-23-1190",
@@ -18537,7 +18573,7 @@
       "bearing": 35.7,
       "nameCn": "上海"
     },
-    "aircraftType": "A21N"
+    "aircraftType": "A333"
   },
   {
     "id": "VU8515-arr-2026-12-23-1195",
@@ -18609,7 +18645,7 @@
       "bearing": 53.7,
       "nameCn": "東京成田"
     },
-    "aircraftType": "A20N"
+    "aircraftType": "A21N"
   },
   {
     "id": "BR834-dep-2026-12-23-1210",
@@ -18645,7 +18681,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A333"
   },
   {
     "id": "TW642-dep-2026-12-23-1220",
@@ -18825,7 +18861,7 @@
       "bearing": 205.5,
       "nameCn": "新加坡"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A20N"
   },
   {
     "id": "NX658-dep-2026-12-23-1285",
@@ -18843,7 +18879,7 @@
       "bearing": 84.8,
       "nameCn": "高雄"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A21N"
   },
   {
     "id": "5J362-arr-2026-12-23-1285",
@@ -18915,7 +18951,7 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "5J363-dep-2026-12-23-1345",
@@ -18951,7 +18987,7 @@
       "bearing": 37.5,
       "nameCn": "上海浦東"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   },
   {
     "id": "NX949-arr-2026-12-23-1375",
@@ -18969,7 +19005,7 @@
       "bearing": 264.1,
       "nameCn": "河內"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A321"
   },
   {
     "id": "NX985-arr-2026-12-23-1380",
@@ -18987,7 +19023,7 @@
       "bearing": 220.8,
       "nameCn": "峴港"
     },
-    "aircraftType": "A320"
+    "aircraftType": "A21N"
   },
   {
     "id": "NX991-arr-2026-12-23-1400",
@@ -19023,6 +19059,6 @@
       "bearing": 65.8,
       "nameCn": "台北"
     },
-    "aircraftType": "A321"
+    "aircraftType": "A320"
   }
 ]
