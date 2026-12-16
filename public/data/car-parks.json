@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-12-15T15:02:17.001878+00:00",
+  "fetchedAtUtc": "2026-12-16T09:11:27.765489+00:00",
   "sources": {
     "name": "交通事務局 (DSAT) – 停車場資料",
     "dataset": "https://data.gov.mo/Detail?id=ac55c2f1-780a-4dc8-875f-851b2203b706",
@@ -2529,9 +2529,9 @@
     {
       "id": "7053",
       "name": {
-        "zh": "港珠澳大橋邊檢大樓西停車場",
-        "pt": "Auto-Silo Oeste do Posto Fronteirico da Ponte Hong Kong-Zhuhai-Macau",
-        "en": "Auto-Silo Oeste do Posto Fronteirico da Ponte Hong Kong-Zhuhai-Macau"
+        "zh": "港珠澳大橋邊檢大樓西公共停車場",
+        "pt": "Parque de Estacionamento Público Oeste do Posto Fronteiriço da Ponte Hong Kong-Zhuhai-Macau",
+        "en": "West Public Car Park of the HZMB Macao Frontier Post"
       },
       "location": {
         "zh": "位於港珠澳大橋澳門邊檢大樓西側的停車場",
@@ -5380,6 +5380,62 @@
       "coordinates": [
         113.556733,
         22.160106
+      ]
+    },
+    {
+      "id": "7105",
+      "name": {
+        "zh": "沙梨頭南街公共停車場",
+        "pt": "Rua Sul do Patane",
+        "en": "Rua Sul do Patane"
+      },
+      "location": {
+        "zh": "沙梨頭南街旁之區域",
+        "pt": "Constituído por uma área situada ao lado da Rua Sul do Patane.",
+        "en": "Constituído por uma área situada ao lado da Rua Sul do Patane."
+      },
+      "entrance": {
+        "zh": "沙梨頭南街",
+        "pt": "Rua Sul do Patane.",
+        "en": "Rua Sul do Patane."
+      },
+      "phone": "",
+      "heightLimitM": null,
+      "fees": {
+        "light": {
+          "zh": "",
+          "pt": "",
+          "en": ""
+        },
+        "heavy": {
+          "zh": "",
+          "pt": "",
+          "en": ""
+        },
+        "moto": {
+          "zh": "(日間)每半小時MOP$1\n(夜間) 每半小時MOP$0.5",
+          "pt": "Mop $1 a cada meia hora(Diurno)\nMOP $0,5 a cada meia hora (Nocturno)",
+          "en": "(Daytime) MOP1 for each half an hour\n(Nighttime) MOP0.5 for each half an hour"
+        },
+        "remark": {
+          "zh": "日間：上午八時至下午八時前\n夜間：下午八時至翌日上午八時前\n重型及輕型電單車：日間普通票，每半小時或不足半小時為澳門幣1元。夜間普通票，每半小時或不足半小時為澳門幣0.5元。\n進入停車場並於十五分鐘內離場，免收相關泊車費用。",
+          "pt": "Diurno:Das 8,00 horas até antes das 20,00 horas.\nNocturno:Das 20,00 horas até antes das 8,00 horas do dia seguintes.\nMotociclos e ciclomotores: Bilhete simples diurno - 1 pataca por cada meia hora ou fracção. O bilhete simples nocturno - Por cada hora ou fracção: 0,5 patacas.\nA entrada no parque de estacionamento e a saída dentro de 15 minutos estão isentas da tarifa devida pelo estacionamento.",
+          "en": "Day:From 8 a.m. to no later than 8 p.m..\nNight:From 8 p.m. to no later than 8 a.m. of the next day.\nLight and Heavy Motorcycles: Regular Fee (Day), every half an hour or part thereof MOP$1. Regular Fee(Night): every half an hour or part thereof MOP$0.5.\nFree parking for entering and exiting within 15 minutes."
+        }
+      },
+      "zone": {
+        "zh": "澳門",
+        "pt": "Macau",
+        "en": "Macau"
+      },
+      "parish": {
+        "zh": "筷子基區",
+        "pt": "Fai Chi Kei",
+        "en": "Fai Chi Kei"
+      },
+      "coordinates": [
+        113.544051,
+        22.205529
       ]
     }
   ]
