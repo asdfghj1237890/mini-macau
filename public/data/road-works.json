@@ -1,6 +1,6 @@
 {
-  "fetchedAtUtc": "2026-12-20T22:03:46.398771+00:00",
-  "exportedAt": "2026-12-21T00:30:18+0800",
+  "fetchedAtUtc": "2026-12-22T01:16:43.397407+00:00",
+  "exportedAt": "2026-12-22T00:30:18+0800",
   "source": {
     "name": "交通事務局 (DSAT) – 工程改道消息",
     "dataset": "https://data.gov.mo/Detail?id=81c17efc-3e92-484e-ab14-de7fa0f90f01",
@@ -2964,46 +2964,6 @@
       "coordinates": [
         113.563484,
         22.165818
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3625/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "氹仔孫逸仙博士大馬路",
-        "pt": "Avenida Dr. Sun Yat Sen na Ilha da Taipa"
-      },
-      "reason": {
-        "zh": "電纜鋪設工程",
-        "pt": "Obra de Lançamento de Cabos"
-      },
-      "principal": {
-        "zh": "澳門電力股份有限公司",
-        "pt": "CEM"
-      },
-      "contractor": {
-        "zh": "鴻運工程有限公司 ; 長江建築有限公司 ; 利成建築工程有限公司 ; 景銘建築工程有限公司 ; 瑞權工程有限公司",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因繼續進行電纜鋪設、安裝活動鐵柱基礎工程，相關道路將引入以下臨時交通改動措施：\n於本年12月5日至12月22日\n介乎基馬拉斯大馬路與韶關街之間一段氹仔孫逸仙博士大馬路實施有限度通車；\n肇慶街實施有限度通車。\n於本年12月9日至12月22日\n臨時停用（T304）的巴士站，並於氹仔孫逸仙博士大馬路近藝居的路段將用作設置臨時巴士站。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido às obras de lançamento de cabos e de Colocação de Fundações para Postes Metálicas e de trabalho de instalação da painel informativo urbano, serão introduzidas alterações temporarias ao trânsito nas seguintes vias:\nnos dias 05/12/2026 a 22/12/2026\no troço da Avenida Dr. Sun Yat Sen na Ilha da Taipa entre a Avenida de Guimarães e a Rua Siu Kuan ficará com condicionamentos ao trânsito;\no troço da Rua de Siu Heng ficará com condicionamentos ao trânsito.\nnos dias 09/12/2026 a 22/12/2026\nsendo desactivação provisória da paragem de autocarros (T304), passando temporáriamente no troço da Avenida Dr. Sun Yat Sen na Ilha da Taipa junto do Casa do Museu.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 17,
-        "hours": 0
-      },
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-22",
-      "onlineDate": "2026-12-03",
-      "coordinates": [
-        113.556384,
-        22.161071
       ],
       "previousNotice": null
     },
