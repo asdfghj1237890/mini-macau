@@ -1,6 +1,6 @@
 {
-  "fetchedAtUtc": "2026-12-22T01:16:43.397407+00:00",
-  "exportedAt": "2026-12-22T00:30:18+0800",
+  "fetchedAtUtc": "2026-12-22T23:37:05.637581+00:00",
+  "exportedAt": "2026-12-23T00:30:18+0800",
   "source": {
     "name": "交通事務局 (DSAT) – 工程改道消息",
     "dataset": "https://data.gov.mo/Detail?id=81c17efc-3e92-484e-ab14-de7fa0f90f01",
@@ -2888,46 +2888,6 @@
       "previousNotice": null
     },
     {
-      "id": "3639/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "塘巷,風爐匠巷",
-        "pt": "Travessa do Lago,Travessa do Fogueiro"
-      },
-      "reason": {
-        "zh": "管道鋪設工程",
-        "pt": "Obra de Assentamento de Tubos de PVC"
-      },
-      "principal": {
-        "zh": "澳門電訊股份有限公司",
-        "pt": "CTM"
-      },
-      "contractor": {
-        "zh": "鴻運工程有限公司",
-        "pt": "E & E Empresa de Instalaçòes e Engenharia Lda."
-      },
-      "details": {
-        "zh": "因進行管道鋪設工程，於2026年12月3日至22日，塘巷、風爐匠巷將實施封閉交通，並禁止車輛停泊在該路段的上落客貨區。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido a obra de assentamento de tubos de PVC, a Travessa do Lago, a Travessa do Fogueiro ficarão vedadas ao trânsito, sendo proibido o estacionamento na zona de carga-descarga e tomada-largada de passageiros deste troço, nos dias 03 a 22/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 20,
-        "hours": 0
-      },
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-22",
-      "onlineDate": "2026-12-01",
-      "coordinates": [
-        113.543589,
-        22.203143
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "3518/2026",
       "restriction": "limited",
       "restrictionText": {
@@ -4406,86 +4366,6 @@
         22.150783
       ],
       "previousNotice": null
-    },
-    {
-      "id": "3798/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "離島醫院大馬路",
-        "pt": "Avenida do Hospital das Ilhas"
-      },
-      "reason": {
-        "zh": "設置標線及標誌工作",
-        "pt": "Trabalhos de Instalação de Sinalização Horizontal e Vertical"
-      },
-      "principal": {
-        "zh": "交通事務局",
-        "pt": "DSAT"
-      },
-      "contractor": {
-        "zh": "梁坤華建築商",
-        "pt": "梁坤華建築商"
-      },
-      "details": {
-        "zh": "因進行設置標線及標誌工作，於本年12月21日至22日，每日上午9時30分至下午4時30分，離島醫院大馬路近澳門鏡湖護理學院的路段將實施有限度通車。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de instalação de sinalização horizontal e vertical, o troço da Avenida do Hospital das Ilhas junto do Instituto de Enfermagem Kiang Wu de Macau ficará com condicionamentos ao trânsito, das 09H30 às 16H30, nos dias 21 a 22/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 1,
-        "hours": 7
-      },
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-22",
-      "onlineDate": "2026-12-19",
-      "coordinates": [
-        113.56802,
-        22.135688
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3805/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "濠江大馬路",
-        "pt": "Avenida Hou Kong"
-      },
-      "reason": {
-        "zh": "維修路面工程",
-        "pt": "Obra de Reparação de Pavimento"
-      },
-      "principal": {
-        "zh": "葛洲壩集團-葛洲壩水務-寧波排水-明信建築-葛洲壩澳門合作經營",
-        "pt": "CONSORCIO DE CGGC-CGGCW0NBMS-MS-CGGCM"
-      },
-      "contractor": {
-        "zh": "",
-        "pt": ""
-      },
-      "details": {
-        "zh": "因進行維修路面工程，於本年12月21日至22日，濠江大馬路近泰安大馬路的路段將實施有限度通車。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido a obra de reparação do pavimento, o troço da Avenida Hou Kong junto da Avenida de Tai On ficará com condicionamentos ao trânsito, do dia 21/12/2026 ao dia 22/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e/ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 2,
-        "hours": 0
-      },
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-22",
-      "onlineDate": "2026-12-19",
-      "coordinates": [
-        113.562879,
-        22.205039
-      ],
-      "previousNotice": "3335/2026"
     },
     {
       "id": "3816/2026",
