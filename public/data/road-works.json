@@ -1,6 +1,6 @@
 {
-  "fetchedAtUtc": "2026-12-23T23:12:57.714069+00:00",
-  "exportedAt": "2026-12-24T00:30:19+0800",
+  "fetchedAtUtc": "2026-12-24T23:42:39.078589+00:00",
+  "exportedAt": "2026-12-25T00:30:18+0800",
   "source": {
     "name": "交通事務局 (DSAT) – 工程改道消息",
     "dataset": "https://data.gov.mo/Detail?id=81c17efc-3e92-484e-ab14-de7fa0f90f01",
@@ -2728,46 +2728,6 @@
       "previousNotice": null
     },
     {
-      "id": "3561/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車",
-        "pt": "Ficará com condicionamentos ao trânsito"
-      },
-      "location": {
-        "zh": "九澳堤壩馬路內路",
-        "pt": "Via Interior da Estrada da Barragem de Ká Hó"
-      },
-      "reason": {
-        "zh": "管道鋪設工程",
-        "pt": "Obra de Assentamento de Tubos de PVC"
-      },
-      "principal": {
-        "zh": "澳門電訊股份有限公司",
-        "pt": "CTM"
-      },
-      "contractor": {
-        "zh": "鴻運工程有限公司",
-        "pt": "E & E Empresa de Instalaçòes e Engenharia Lda."
-      },
-      "details": {
-        "zh": "因進行管道鋪設工程，於2026年12月3日至24日，九澳堤壩馬路內路近街燈棟編號955C13的路段將實施有限度通車，另准許相關工作車輛於工作時在該路段短暫停泊。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido a obra de assentamento de tubos de PVC, o troço da via Interior da Estrada da Barragem de Ká Hó junto da iluminação pública n.o 955C13 ficará com condicionamentos ao trânsito, sendo permitida a paragem momentânea da viatura de trabalho no local em causa, durante a execução do trabalho, nos dias 03 a 24/12/2026.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 22,
-        "hours": 0
-      },
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-24",
-      "onlineDate": "2026-12-01",
-      "coordinates": [
-        113.577286,
-        22.134237
-      ],
-      "previousNotice": null
-    },
-    {
       "id": "3616/2026",
       "restriction": "no_parking",
       "restrictionText": {
@@ -2884,46 +2844,6 @@
       "coordinates": [
         113.547057,
         22.19729
-      ],
-      "previousNotice": null
-    },
-    {
-      "id": "3681/2026",
-      "restriction": "limited",
-      "restrictionText": {
-        "zh": "有限度通車(佔用一條行車道)",
-        "pt": "Ficará condicionada a duas faixas de rodagem"
-      },
-      "location": {
-        "zh": "運動場道,體育路,奧林匹克游泳館圓形地,東亞運大馬路",
-        "pt": "Avenida do Estádio,Rua do Desporto,Rotunda da Piscina Olímpica,Avenida dos Jogos da Ásia Oriental"
-      },
-      "reason": {
-        "zh": "路面重鋪工程,設置標線及標誌工作",
-        "pt": "Obra de Repavimentação,Trabalhos de Instalação de Sinalização Horizontal e Vertical"
-      },
-      "principal": {
-        "zh": "公共建設局,交通事務局",
-        "pt": "DSOP,DSAT"
-      },
-      "contractor": {
-        "zh": "利成建築工程有限公司,蔣國良建築商, 新宏達建材裝飾工程有限公司",
-        "pt": "LEI SENG CONSTRUCTION CO.LTD,Construtor Civil Cheong Kuok Leong, Xing Wang Tat Comp. Lda"
-      },
-      "details": {
-        "zh": "為進行路面重鋪工程及設置標線及標誌工作，氹仔相關路段將引入以下臨時交通措施：\n禁止車輛停泊\n於本年12月6日至17日，運動場道編號1150（1至14）的咪錶泊車位；\n於本年12月14日至15日，運動場道編號1147（1至14）、1148（15至32）及1149（33至42）的咪錶泊車位。\n有限度通車（准許相關工作機械停放）\n於本年12月15日中午12時至16日上午7時，近運動場道的一段奧林匹克游泳館圓形地；\n於本年12月16日上午7時至17日凌晨2時、12月18日上午7時至19日凌晨2時，近運動場道的一段運動場圓形地；\n於本年12月17日上午7時至18日晚上8時，近奧林匹克體育中心的一段體育路；\n於本年12月19日上午7時至24日上午8時，近運動場道的一段排角路；\n於本年12月24日上午7時至中午12時，近運動場圓形地的一段運動場道。\n有限度通車（每日上午9時30分至下午5時30分）\n於本年12月7日至16日，運動場道（往奧林匹克游泳館圓形地方向）；\n於本年12月15日及23日，奧林匹克游泳館圓形地及近奧林匹克游泳館圓形地的一段東亞運大馬路。\n有限度通車（每日晚上8時至翌日上午7時，在警方協助下佔用一條車道）\n於本年12月15日及23日，運動場道（往運動場圓形地方向）；\n於本年12月16日、18日、21日至23日，運動場道（往奧林匹克游泳館圓形地方向）。\n無出口道路（在警方協助下）\n於本年12月17日晚上8時至翌日上午7時，體育路。\n臨時停用巴士站\n於本年12月7日至17日，T347_運動場/體育中心。\n設置臨時巴士站\n於本年12月7日至17日，近燈柱編號766D05的一段運動場道，T347_運動場/體育中心。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido as obra de repavimentação e trabalhos de instalação de sinalização horizontal e vertical, serão introduzidas alterações provisórias ao trânsito nas seguintes vias na Ilha da Taipa:\nSerá proibido estacionar\nNos dias 06 a 17/12/2026, nos lugares-parque de automóvel ligeiro com parquímetros n.os 1150(01-14) na Avenida do Estádio;\nNos dias 14 a 15/12/2026, nos lugares-parque de automóvel ligeiro com parquímetros n.os 1147(01-14), 1148(15-32) e 1149(33-42) na Avenida do Estádio.\nFicarão com condicionamento ao trânsito (Será permitido o estacionamento das maquínas de trabalhos)\nDas 12H00 do dia 15/12/2026 às 07H00 do dia 16/12/2026, o troço da Rotunda da Piscina Olímpica junto da Avenida do Estádio;\nDas 07H00 do dia 16/12/2026 às 02H00 do dia 17/12/2026 e das 07H00 do dia 18/12/2026 às 02H00 do dia 19/12/2026, o troço da Rotunda do Estádio junto da Avenida do Estádio;\nDas 07H00 do dia 17/12/2026 às 20H00 do dia 18/12/2026, o troço da Rua do Desporto junto da Centro Desportivo Olímpico;\nDas 07H00 do dia 19/12/2026 às 08H00 do dia 24/12/2026, o troço da Rua do Pai Kok junto da Avenida do Estádio;\nDas 07H00 às 12H00 do dia 24/12/2026, o troço da Avenida do Estádio junto da Rotunda do Estádio.\nFicará com condicionamentos ao trânsito (Das 09H30 às 17H30)\nNos dias 07 e 16/12/2026, a Avenida do Estádio (para a Rotunda da Piscina Olímpica );\nNos dias 15 e 23/12/2026, a Rotunda da Piscina Olímpica e o troço da Avenida dos Jogos da Ásia Oriental junto da Rotunda da Piscina Olímpica.\nFicará com condicionamentos ao trânsito (Das 20H00 às 07H00, menos uma faixa de rodagem e com apoio policial)\nNos dias 15 e 23/12/2026, a Avenida do Estádio (para a Rotunda do Estádio);\nNos dias 16, 18, 21 a 23/12/2026, a Avenida do Estádio (para a Rotunda da Piscina Olímpica ).\nFicará sem saída (e com apoio policial)\nDas 20H00 do dia 17/12/2026 às 07H00 do dia 18/12/2026, a Rua do Desporto.\nSerá provisóriamente desactivada a paragem de autocarros públicos\nNos dias 07 a 17/12/2026, T347_ Estádio / Centro Desportivo.\nColocação provisória de paragem de autocarros públicos\nNos dias 07 a 17/12/2026, o troço da Avenida do Estádio junto da iluminação pública n.o 766D05, T347_ Estádio / Centro Desportivo.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 18,
-        "hours": 3
-      },
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-24",
-      "onlineDate": "2026-12-04",
-      "coordinates": [
-        113.552541,
-        22.155068
       ],
       "previousNotice": null
     },
@@ -4286,46 +4206,6 @@
         22.203314
       ],
       "previousNotice": null
-    },
-    {
-      "id": "3834/2026",
-      "restriction": "no_parking",
-      "restrictionText": {
-        "zh": "禁止泊車",
-        "pt": "Ficará proibido ao estacionamento"
-      },
-      "location": {
-        "zh": "運動場道",
-        "pt": "Avenida do Estádio"
-      },
-      "reason": {
-        "zh": "路面重鋪工程設置標線及標誌工作",
-        "pt": "Obra de RepavimentaçãoTrabalhos de Instalação de Sinalização Horizontal e Vertical"
-      },
-      "principal": {
-        "zh": "交通事務局",
-        "pt": "DSAT"
-      },
-      "contractor": {
-        "zh": "蔣國良建築商,利成建築工程有限公司",
-        "pt": "Construtor Civil Cheong Kuok Leong, Lei Seng Construction Co.Ltd"
-      },
-      "details": {
-        "zh": "為繼續進行檢測及設置標線及標誌工作，氹仔相關路段將引入以下臨時交通措施：\n禁止車輛停泊\n於本年12月21日至24日下午6時，運動場道編號1147（1至14）、1148（15至32）及1149（33至42）的咪錶泊車位。\n有限度通車\n於本年12月24日中午12時至晚上8時，運動場道；\n於本年12月28日及29日上午9時30分至下午5時30分，運動場道及體育路。\n敬請駕駛者遵守路上所設置之臨時交通標誌、服從交通警員之指揮及諒解是次改動所造成之不便。因應現場交通情況，本局及/或交通警員可即時終止此交通通告。",
-        "pt": "Devido aos trabalhos de instalação de sinalização horizontal e vertical, serão introduzidas alterações provisórias ao trânsito nas seguintes vias na Ilha da Taipa:\nSerá proibido estacionar\nNos dias 21/12/2026 às 18H00 do dia 24/12/2026, nos lugares-parque de automóvel ligeiro com parquímetros n.os 1147(01-14), 1148(15-32) e 1149(33-42) na Avenida do Estádio.\nFicará com condicionamentos ao trânsito\nDas 12H00 às 20H00 do dia 24/12/2026, a Avenida do Estádio;\nDas 09H30 às 17H30 nos dias 28 e 29/12/2026, a Avenida do Estádio e a Rua do Desporto.\nA DSAT solicita aos senhores condutores o respeito pela sinalização provisória instalada e pelas indicações dadas pelos agentes da Brigada de Trânsito, bem como a máxima compreensão pelos transtornos causados. De acordo com as condições de trânsito em locais, esta Direcção de Serviços e /ou agentes da Brigada de Trânsito podem cessar imediatamente este Aviso."
-      },
-      "duration": {
-        "days": 3,
-        "hours": 9
-      },
-      "startDate": "2026-12-21",
-      "endDate": "2026-12-24",
-      "onlineDate": "2026-12-19",
-      "coordinates": [
-        113.551561,
-        22.153858
-      ],
-      "previousNotice": "3681/2026"
     },
     {
       "id": "3840/2026",
