@@ -1,5 +1,5 @@
 {
-  "fetchedAtUtc": "2026-12-23T00:18:17.876290+00:00",
+  "fetchedAtUtc": "2026-12-24T00:10:44.584079+00:00",
   "sources": {
     "name": "交通事務局 (DSAT) – 停車場資料",
     "dataset": "https://data.gov.mo/Detail?id=ac55c2f1-780a-4dc8-875f-851b2203b706",
@@ -2562,8 +2562,8 @@
           "en": "MOP$2(Day)\nMOP$1(Night)"
         },
         "remark": {
-          "zh": "日間：上午八時至下午八時前\n夜間：下午八時至翌日上午八時前",
-          "pt": "Diurno:Das 8,00 horas até antes das 20,00 horas.\nNocturno:Das 20,00 horas até antes das 8,00 horas do dia seguintes.",
+          "zh": "日間：上午八時至下午八時前 夜間：下午八時至翌日上午八時前\n輕型汽車：日間普通票，每半小時或不足半小時為澳門幣3元。夜間普通票，每半小時或不足半小時為澳門幣1.5元。\n重型及輕型電單車：日間普通票，每半小時或不足半小時為澳門幣1元。夜間普通票，每半小時或不足半小時為澳門幣0.5元。\n輕型汽車在每連續二十四小時內按上款計算的泊車費用上限為澳門元75元。\n重型及輕型摩托車在每連續二十四小時內按上款計算的泊車費用上限為澳門元10元。",
+          "pt": "Diurno：Das 8,00 horas até antes das 20,00 horas.\nNocturno：Das 20,00 horas até antes das 8,00 horas do dia seguintes.\nO valor máximo de tarifas de estacionamento para automóveis ligeiros, calculado nos termos do número anterior, é de 75 patacas por cada período contínuo de vinte e quatro horas.\nO valor máximo de tarifas de estacionamento para motociclos e ciclomotores, calculado nos termos, é de 10 patacas por cada período contínuo de vinte e quatro horas.\nO valor máximo de tarifas de estacionamento para automóveis ligeiros, calculado nos termos do número anterior, é de 75 patacas por cada período contínuo de vinte e quatro horas.\nO valor máximo de tarifas de estacionamento para motociclos e ciclomotores, calculado nos termos, é de 10 patacas por cada período contínuo de vinte e quatro horas.",
           "en": "Day:From 8 a.m. to no later than 8 p.m..\nNight:From 8 p.m. to no later than 8 a.m. of the next day."
         }
       },
