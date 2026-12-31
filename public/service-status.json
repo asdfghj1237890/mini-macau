@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-31",
-  "fetchedAtUtc": "2026-12-30T17:26:15.244070+00:00",
-  "dayOfWeek": 3,
-  "dayCategory": "weekday",
-  "isHoliday": false,
+  "date": "2027-01-01",
+  "fetchedAtUtc": "2026-12-31T17:40:16.806801+00:00",
+  "dayOfWeek": 4,
+  "dayCategory": "holiday",
+  "isHoliday": true,
   "totalRoutes": 91,
   "inactive": [],
   "errors": []
