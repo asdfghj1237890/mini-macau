@@ -1,0 +1,48 @@
+{
+  "7075": {
+    "effectiveAt": "2027-01-01T00:00:00+08:00",
+    "sources": [
+      "https://www.gov.mo/zh-hant/news/1291370/",
+      "https://www.mlm.com.mo/tc/BPTIparking_LVM.html",
+      "https://www.mlm.com.mo/pt/BPTIparking_LVM.html",
+      "https://www.mlm.com.mo/en/BPTIparking_LVM.html"
+    ],
+    "remarks": {
+      "zh": {
+        "before": "輕型汽車︰日間普通票，每半小時或不足半小時為澳門幣3元。\n夜間普通票，每半小時或不足半小時為澳門幣1.5元。\n於2026年4月1日至12月31日實行優惠︰\n每24小時封頂收費MOP60，此收費優惠模式可連續使用八日\n重型及輕型電單車︰日間普通票，每半小時或不足半小時為澳門幣1元。\n夜間普通票，每半小時或不足半小時為澳門幣0.5元。\n於2026年4月1日至12月31日實行優惠︰\n每24小時封頂收費MOP15，此收費優惠模式可連續使用八日\n當持普通票車輛在停車場連續泊車超過規定之泊車時間上限，其後(即由連續停泊的第九日起)每半小時或不足半小時收取雙倍的泊車費用",
+        "after": "輕型汽車︰日間普通票，每半小時或不足半小時為澳門幣3元。\n夜間普通票，每半小時或不足半小時為澳門幣1.5元。\n適用於2027年1月1日起入場的車輛︰\n每連續24小時封頂收費MOP75，此收費優惠模式可連續使用八日\n重型及輕型電單車︰日間普通票，每半小時或不足半小時為澳門幣1元。\n夜間普通票，每半小時或不足半小時為澳門幣0.5元。\n適用於2027年1月1日起入場的車輛︰\n每連續24小時封頂收費MOP10，此收費優惠模式可連續使用八日\n封頂優惠不適用於電動車專用泊位。\n當持普通票車輛在停車場連續泊車超過規定之泊車時間上限，其後(即由連續停泊的第九日起)每半小時或不足半小時收取雙倍的泊車費用"
+      },
+      "pt": {
+        "before": "Automóveis ligeiros:\nBilhete simples diurno: 3 patacas por cada meia hora ou fracção.\nBilhete simples nocturno: 1,5 patacas por cada meia hora ou fracção.\nSerá aplicado um desconto de 1 de Abril a 31 de Dezembro de 2026:\nTarifa máxima de 60 patacas por 24 horas, e este modelo de tarifa promocional pode ser utilizado por oito dias consecutivos\nMotociclos e ciclomotores:\nBilhete simples diurno: 1 patacas por cada meia hora ou fracção.\nBilhete simples nocturno: 0,5 patacas por cada meia hora ou fracção.\nSerá aplicado um desconto de 1 de Abril a 31 de Dezembro de 2026:\nTarifa máxima de 15 patacas por 24 horas, e este modelo de tarifa promocional pode ser utilizado por oito dias consecutivos\n\nQuando o estacionamento contínuo do veículo com bilhete simples exceder o período máximo de estacionamento estipulado do parque de estacionamento (ou seja, a partir do nono dia de estacionamento contínuo), passará a ser cobrado, por cada meia hora ou fracção, o dobro da tarifa de estacionamento",
+        "after": "Automóveis ligeiros:\nBilhete simples diurno: 3 patacas por cada meia hora ou fracção.\nBilhete simples nocturno: 1,5 patacas por cada meia hora ou fracção.\nPromoção para veículos que entrem a partir de 1 de janeiro de 2027:\nLimite de 75 patacas por cada período contínuo de 24 horas, e este modelo de tarifa promocional pode ser utilizado por oito dias consecutivos\nMotociclos e ciclomotores:\nBilhete simples diurno: 1 patacas por cada meia hora ou fracção.\nBilhete simples nocturno: 0,5 patacas por cada meia hora ou fracção.\nPromoção para veículos que entrem a partir de 1 de janeiro de 2027:\nLimite de 10 patacas por cada período contínuo de 24 horas, durante até oito dias consecutivos\nA promoção exclui os lugares destinados a veículos eléctricos.\n\nQuando o estacionamento contínuo do veículo com bilhete simples exceder o período máximo de estacionamento estipulado do parque de estacionamento (ou seja, a partir do nono dia de estacionamento contínuo), passará a ser cobrado, por cada meia hora ou fracção, o dobro da tarifa de estacionamento"
+      },
+      "en": {
+        "before": "Light vehicles:\nDaytime fee: MOP3 per half hour or less.\nNighttime fee: MOP1.5 per half hour or less.\nPromotion (1/4/2026-31/12/2026): 24-hour maximum charge MOP60, Maximum of 8 consecutive days\nMotorcycle:\nDaytime fee: MOP1 per half hour or less.\nNighttime fee: MOP0.5 per half hour or less.\nPromotion (1/4/2026-31/12/2026): 24-hour maximum charge MOP15, Maximum of 8 consecutive days\nIf a vehicle parks beyond the maximum permitted parking time, double the parking fee will be charged for each subsequent half hour or less, beginning on the ninth consecutive day of parking.",
+        "after": "Light vehicles:\nDaytime fee: MOP3 per half hour or less.\nNighttime fee: MOP1.5 per half hour or less.\nFor vehicles entering from 1 Jan 2027: MOP75 cap per continuous 24-hour period, Maximum of 8 consecutive days\nMotorcycle:\nDaytime fee: MOP1 per half hour or less.\nNighttime fee: MOP0.5 per half hour or less.\nFor vehicles entering from 1 Jan 2027: MOP10 cap per continuous 24-hour period, Maximum of 8 consecutive days\nThe cap does not apply to designated EV parking spaces.\nIf a vehicle parks beyond the maximum permitted parking time, double the parking fee will be charged for each subsequent half hour or less, beginning on the ninth consecutive day of parking."
+      }
+    }
+  },
+  "7094": {
+    "effectiveAt": "2027-01-01T00:00:00+08:00",
+    "sources": [
+      "https://www.gov.mo/zh-hant/news/1291370/",
+      "https://www.mlm.com.mo/tc/BPTIparking_HP.html",
+      "https://www.mlm.com.mo/pt/BPTIparking_HP.html",
+      "https://www.mlm.com.mo/en/BPTIparking_HP.html"
+    ],
+    "remarks": {
+      "zh": {
+        "before": "重型汽車︰日間普通票，每半小時或不足半小時為澳門幣6元。\n夜間普通票，每半小時或不足半小時為澳門幣3元。\n於2026年9月1日至12月31日實行優惠︰首小時免費\n當持普通票車輛在停車場連續泊車超過規定之泊車時間上限，其後(即由連續停泊的第九日起)每半小時或不足半小時收取雙倍的泊車費用",
+        "after": "重型汽車︰日間普通票，每半小時或不足半小時為澳門幣6元。\n夜間普通票，每半小時或不足半小時為澳門幣3元。\n首小時免費泊車優惠自2027年1月1日起延續。\n當持普通票車輛在停車場連續泊車超過規定之泊車時間上限，其後(即由連續停泊的第九日起)每半小時或不足半小時收取雙倍的泊車費用"
+      },
+      "pt": {
+        "before": "Automóveis pesados:\nBilhete simples diurno: 6 patacas por cada meia hora ou fracção.\nBilhete simples nocturno: 3 patacas por cada meia hora ou fracção.\nSerá aplicada uma promoção de 1 de Setembro a 31 de Dezembro de 2026: primeira meia hora gratuita\nQuando o estacionamento contínuo do veículo com bilhete simples exceder o período máximo de estacionamento estipulado do parque de estacionamento (ou seja, a partir do nono dia de estacionamento contínuo), passará a ser cobrado, por cada meia hora ou fracção, o dobro da tarifa de estacionamento",
+        "after": "Automóveis pesados:\nBilhete simples diurno: 6 patacas por cada meia hora ou fracção.\nBilhete simples nocturno: 3 patacas por cada meia hora ou fracção.\nA partir de 1 de janeiro de 2027 mantém-se a primeira hora gratuita.\nQuando o estacionamento contínuo do veículo com bilhete simples exceder o período máximo de estacionamento estipulado do parque de estacionamento (ou seja, a partir do nono dia de estacionamento contínuo), passará a ser cobrado, por cada meia hora ou fracção, o dobro da tarifa de estacionamento"
+      },
+      "en": {
+        "before": "Heavy Vehicles:\nDaytime fee: MOP6 per half hour or less.\nNighttime fee: MOP3 per half hour or less.\nPromotion (1/9/2026-31/12/2026): Free for first hour\nIf a vehicle parks beyond the maximum permitted parking time, double the parking fee will be charged for each subsequent half hour or less, beginning on the ninth consecutive day of parking.",
+        "after": "Heavy Vehicles:\nDaytime fee: MOP6 per half hour or less.\nNighttime fee: MOP3 per half hour or less.\nThe first-hour-free promotion continues from 1 Jan 2027.\nIf a vehicle parks beyond the maximum permitted parking time, double the parking fee will be charged for each subsequent half hour or less, beginning on the ninth consecutive day of parking."
+      }
+    }
+  }
+}

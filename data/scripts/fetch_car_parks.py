@@ -52,6 +52,7 @@ DATASET_PAGE = "https://data.gov.mo/Detail?id=ac55c2f1-780a-4dc8-875f-851b2203b7
 VACANCY_DATASET_PAGE = "https://data.gov.mo/Detail?id=ea50a770-cc35-47cc-a3ba-7f60092d4bc4"
 API_URL = "https://dsat.apigateway.data.gov.mo/car_park_detail?lang=zh_TW"
 OUTPUT_PATH = Path(__file__).parent.parent.parent / "public" / "data" / "car-parks.json"
+REMARK_CORRECTIONS_PATH = Path(__file__).parent.parent / "car_park_remark_corrections.json"
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; mini-macau data pipeline)"}
 TIMEOUT = 30
@@ -124,7 +125,28 @@ def parse_coords(x_raw: object, y_raw: object) -> list[float] | None:
     return [round(lng, 6), round(lat, 6)]
 
 
-def build_record(attrs: dict[str, str]) -> dict | None:
+def apply_remark_correction(record: dict, as_of: datetime) -> None:
+    """Correct only a reviewed, exactly matching stale DSAT remark.
+
+    Rules have an explicit effective instant and source URLs. Compare each
+    normalized locale independently so any changed upstream text passes through.
+    Remove the corresponding rule after DSAT has caught up.
+    """
+    rule = REMARK_CORRECTIONS.get(record["id"])
+    if rule is None or as_of < datetime.fromisoformat(rule["effectiveAt"]):
+        return
+    remarks = record["fees"]["remark"]
+    for locale, correction in rule["remarks"].items():
+        if remarks[locale] == correction["before"]:
+            remarks[locale] = correction["after"]
+
+
+# Keep reviewed exceptions separate from generated output, not hard-coded in
+# the importer. Read once; a missing/malformed rules file fails the fetch.
+REMARK_CORRECTIONS = json.loads(REMARK_CORRECTIONS_PATH.read_text(encoding="utf-8"))
+
+
+def build_record(attrs: dict[str, str], as_of: datetime) -> dict | None:
     cp_id = clean(attrs.get("CP_ID"))
     coords = parse_coords(attrs.get("X_coords"), attrs.get("Y_coords"))
     if not cp_id or coords is None:
@@ -134,7 +156,7 @@ def build_record(attrs: dict[str, str]) -> dict | None:
             file=sys.stderr,
         )
         return None
-    return {
+    record = {
         "id": cp_id,
         "name": {"zh": clean(attrs.get("NameC")), "pt": clean(attrs.get("NameP")), "en": clean(attrs.get("NameE"))},
         "location": {
@@ -179,10 +201,13 @@ def build_record(attrs: dict[str, str]) -> dict | None:
         },
         "coordinates": coords,
     }
+    apply_remark_correction(record, as_of)
+    return record
 
 
-def build(records: list[ET.Element]) -> list[dict]:
-    car_parks = [r for el in records if (r := build_record(el.attrib)) is not None]
+def build(records: list[ET.Element], as_of: datetime | None = None) -> list[dict]:
+    as_of = as_of if as_of is not None else datetime.now(timezone.utc)
+    car_parks = [r for el in records if (r := build_record(el.attrib, as_of)) is not None]
     car_parks.sort(key=lambda c: int(c["id"]) if c["id"].isdigit() else 10**9)
     return car_parks
 
@@ -209,7 +234,8 @@ def run() -> int:
     records = root.findall("Car_park_info")
     print(f"  {API_URL}: {len(records)} records")
 
-    car_parks = build(records)
+    fetched_at = datetime.now(timezone.utc)
+    car_parks = build(records, fetched_at)
     if len(car_parks) < MIN_CAR_PARKS:
         print(
             f"ERROR: only {len(car_parks)} usable car parks (< {MIN_CAR_PARKS}) — "
@@ -219,7 +245,7 @@ def run() -> int:
         return 1
 
     output = {
-        "fetchedAtUtc": datetime.now(tz=timezone.utc).isoformat(),
+        "fetchedAtUtc": fetched_at.isoformat(),
         "sources": {
             "name": "交通事務局 (DSAT) – 停車場資料",
             "dataset": DATASET_PAGE,
