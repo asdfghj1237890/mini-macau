@@ -1,22 +1,16 @@
 {
-  "fetchedAtUtc": "2026-12-02T15:55:35.311500+00:00",
+  "fetchedAtUtc": "2027-01-02T01:05:28.512286+00:00",
   "incinerator": {
     "datasetId": "8142c05e-818a-478a-9256-4ecd494d3f87",
     "url": "https://data.gov.mo/Detail?id=8142c05e-818a-478a-9256-4ecd494d3f87",
     "unit": "t",
     "latest": {
-      "period": "2026-09",
-      "receivedT": 57107.675,
-      "electricityMwh": 21424.3,
-      "metalRecycledT": 29.005
+      "period": "2026-10",
+      "receivedT": 61668.95,
+      "electricityMwh": 30738.5,
+      "metalRecycledT": 96.565
     },
     "months": [
-      {
-        "period": "2025-10",
-        "receivedT": 55597.975,
-        "electricityMwh": 25176.3,
-        "metalRecycledT": 110.97
-      },
       {
         "period": "2025-11",
         "receivedT": 54816.115,
@@ -82,6 +76,12 @@
         "receivedT": 57107.675,
         "electricityMwh": 21424.3,
         "metalRecycledT": 29.005
+      },
+      {
+        "period": "2026-10",
+        "receivedT": 61668.95,
+        "electricityMwh": 30738.5,
+        "metalRecycledT": 96.565
       }
     ],
     "facts": {
@@ -101,16 +101,11 @@
     "url": "https://apps.dspa.gov.mo/gis/publicData.html?data=T_Bas_MHWTP_Approved&lng=zh-TW",
     "unit": "t",
     "latest": {
-      "period": "2026-09",
-      "receivedT": 420.935,
-      "processedT": 436.725
+      "period": "2026-10",
+      "receivedT": 403.335,
+      "processedT": 354.98
     },
     "months": [
-      {
-        "period": "2025-10",
-        "receivedT": 381.54,
-        "processedT": 315.46
-      },
       {
         "period": "2025-11",
         "receivedT": 332.43,
@@ -165,6 +160,11 @@
         "period": "2026-09",
         "receivedT": 420.935,
         "processedT": 436.725
+      },
+      {
+        "period": "2026-10",
+        "receivedT": 403.335,
+        "processedT": 354.98
       }
     ]
   },
@@ -173,14 +173,10 @@
     "url": "https://apps.dspa.gov.mo/gis/publicData.html?data=T_Bas_Landfill_Approved&lng=zh-TW",
     "unit": "m3",
     "latest": {
-      "period": "2026-09",
-      "volumeM3": 197692.0
+      "period": "2026-10",
+      "volumeM3": 195932.0
     },
     "months": [
-      {
-        "period": "2025-10",
-        "volumeM3": 70841.0
-      },
       {
         "period": "2025-11",
         "volumeM3": 85075.0
@@ -224,6 +220,10 @@
       {
         "period": "2026-09",
         "volumeM3": 197692.0
+      },
+      {
+        "period": "2026-10",
+        "volumeM3": 195932.0
       }
     ]
   },
@@ -233,18 +233,12 @@
       "url": "https://data.gov.mo/Detail?id=9c555082-70e8-452f-a86b-073cd0da4a55",
       "unit": "m3",
       "latest": {
-        "period": "2026-09",
-        "basicM3": 2416613.0,
-        "biologicalM3": 3527779.0,
-        "totalM3": 5944392.0
+        "period": "2026-10",
+        "basicM3": 2313578.0,
+        "biologicalM3": 3933948.0,
+        "totalM3": 6247526.0
       },
       "months": [
-        {
-          "period": "2025-10",
-          "basicM3": 2358565.0,
-          "biologicalM3": 3197661.0,
-          "totalM3": 5556226.0
-        },
         {
           "period": "2025-11",
           "basicM3": 2193419.0,
@@ -310,6 +304,12 @@
           "basicM3": 2416613.0,
           "biologicalM3": 3527779.0,
           "totalM3": 5944392.0
+        },
+        {
+          "period": "2026-10",
+          "basicM3": 2313578.0,
+          "biologicalM3": 3933948.0,
+          "totalM3": 6247526.0
         }
       ]
     },
@@ -318,14 +318,10 @@
       "url": "https://data.gov.mo/Detail?id=9d257556-9d52-4a59-afa0-d1a2a2bab0a8",
       "unit": "m3",
       "latest": {
-        "period": "2026-09",
-        "totalM3": 870238.0
+        "period": "2026-10",
+        "totalM3": 980216.0
       },
       "months": [
-        {
-          "period": "2025-10",
-          "totalM3": 767840.0
-        },
         {
           "period": "2025-11",
           "totalM3": 641035.0
@@ -369,6 +365,10 @@
         {
           "period": "2026-09",
           "totalM3": 870238.0
+        },
+        {
+          "period": "2026-10",
+          "totalM3": 980216.0
         }
       ]
     },
@@ -377,14 +377,10 @@
       "url": "https://data.gov.mo/Detail?id=a5a05d0e-30c5-4298-81d5-e6bee5af5e8b",
       "unit": "m3",
       "latest": {
-        "period": "2026-09",
-        "totalM3": 1763625.0
+        "period": "2026-10",
+        "totalM3": 1876842.0
       },
       "months": [
-        {
-          "period": "2025-10",
-          "totalM3": 1545532.0
-        },
         {
           "period": "2025-11",
           "totalM3": 1363810.0
@@ -428,6 +424,10 @@
         {
           "period": "2026-09",
           "totalM3": 1763625.0
+        },
+        {
+          "period": "2026-10",
+          "totalM3": 1876842.0
         }
       ]
     },
@@ -436,14 +436,10 @@
       "url": "https://data.gov.mo/Detail?id=4a57b120-60f2-4a36-a6eb-7f93f340f2e6",
       "unit": "m3",
       "latest": {
-        "period": "2026-09",
-        "totalM3": 130775.0
+        "period": "2026-10",
+        "totalM3": 137852.0
       },
       "months": [
-        {
-          "period": "2025-10",
-          "totalM3": 75985.0
-        },
         {
           "period": "2025-11",
           "totalM3": 69760.0
@@ -487,6 +483,10 @@
         {
           "period": "2026-09",
           "totalM3": 130775.0
+        },
+        {
+          "period": "2026-10",
+          "totalM3": 137852.0
         }
       ]
     },
@@ -495,14 +495,10 @@
       "url": "https://apps.dspa.gov.mo/gis/publicData.html?data=V_T_Bas_WWTP_Approved-mia&lng=zh-TW",
       "unit": "m3",
       "latest": {
-        "period": "2026-09",
-        "totalM3": 4255.0
+        "period": "2026-10",
+        "totalM3": 1947.0
       },
       "months": [
-        {
-          "period": "2025-10",
-          "totalM3": 3343.0
-        },
         {
           "period": "2025-11",
           "totalM3": 3338.0
@@ -546,6 +542,10 @@
         {
           "period": "2026-09",
           "totalM3": 4255.0
+        },
+        {
+          "period": "2026-10",
+          "totalM3": 1947.0
         }
       ]
     }
