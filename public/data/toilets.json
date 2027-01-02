@@ -1,6 +1,6 @@
 {
-  "fetchedAtUtc": "2026-12-02T16:04:29.099270+00:00",
-  "updatedAt": "2026-11-14T10:00:02+08:00",
+  "fetchedAtUtc": "2027-01-02T00:10:02.709079+00:00",
+  "updatedAt": "2026-12-30T10:00:02+08:00",
   "sources": {
     "name": "市政署 (IAM) – 公共廁所 / 無障礙公廁",
     "toilets": "https://data.gov.mo/Detail?id=f6a9892d-7e16-49f0-bcd3-573d670cefe5",
@@ -3404,8 +3404,8 @@
       "code": "M20",
       "name": {
         "zh": "塔石廣場公廁",
-        "pt": "Sanitário Público da Praça do Tap Seac",
-        "en": "Public toilet at Tap Seac Square"
+        "pt": "Sanitário Público da Praça do Tap Siac",
+        "en": "Public toilet at Tap Siac Square"
       },
       "address": {
         "zh": "塔石廣場",
@@ -3649,7 +3649,7 @@
       "accessible": false,
       "family": false,
       "closed": false,
-      "photo": "https://www.iam.gov.mo/showFile.ashx?p=iamweb/List13/8_80600dd658218d51425f72b8b5e79e08.jpg",
+      "photo": "https://www.iam.gov.mo/showFile.ashx?p=iamweb/List13/8_4f6898c6e3e3ef3015071e90ce29c45a.JPG",
       "coordinates": [
         113.536218,
         22.193478
